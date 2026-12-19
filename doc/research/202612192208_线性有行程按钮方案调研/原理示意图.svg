@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="850" viewBox="0 0 1340 850" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<defs>
+<marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/></marker>
+</defs>
+<rect x="0" y="0" width="1340" height="850" fill="#f8f9fa"/>
+<rect x="10" y="10" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="28" y="44" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">① 磁轴 + 线性霍尔</text>
+<text x="28" y="68" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">现成键盘开关，传感器直接焊在 PCB 上</text>
+<g transform="translate(10,10)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<rect x="135" y="185" width="160" height="145" fill="#dee2e6" stroke="#495057" stroke-width="1.5" rx="0"/>
+<rect x="185" y="110" width="60" height="110" fill="#ced4da" stroke="#495057" stroke-width="1.5" rx="0"/>
+<rect x="193" y="214" width="44" height="36" fill="#ff8787" stroke="#c92a2a" stroke-width="1.5" rx="0"/>
+<text x="215" y="238" font-size="14" text-anchor="middle" font-weight="bold" fill="#fff">N</text>
+<polyline points="154.0,200.0 172.0,200.0 172.0,208.6 154.0,217.1 172.0,225.7 154.0,234.3 172.0,242.9 154.0,251.4 172.0,260.0 154.0,268.6 172.0,277.1 154.0,285.7 172.0,294.3 154.0,302.9 172.0,311.4 154.0,320.0 172.0,320.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="258.0,200.0 276.0,200.0 276.0,208.6 258.0,217.1 276.0,225.7 258.0,234.3 276.0,242.9 258.0,251.4 276.0,260.0 258.0,268.6 276.0,277.1 258.0,285.7 276.0,294.3 258.0,302.9 276.0,311.4 258.0,320.0 276.0,320.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<rect x="197" y="316" width="36" height="14" fill="#212529" stroke="#212529" stroke-width="1.5" rx="0"/>
+<text x="241" y="327" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">线性霍尔（磁铁正下方）</text>
+<text x="104" y="262" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">回位弹簧</text>
+<rect x="185" y="180" width="60" height="110" fill="none" stroke="#868e96" stroke-width="1.2" rx="0" stroke-dasharray="5,4"/>
+<line x1="322" y1="110" x2="322" y2="180" stroke="#c92a2a" stroke-width="1.5" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<line x1="314" y1="110" x2="330" y2="110" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="314" y1="180" x2="330" y2="180" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="332" y="145.0" font-size="12" fill="#c92a2a" dominant-baseline="middle">行程 ≈3.5 mm</text>
+<text x="215" y="376" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">轴心磁铁随键轴上下，磁场穿透 PCB，无触点</text>
+</g>
+<rect x="455" y="10" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="473" y="44" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">② 直滑电位器（接触式）</text>
+<text x="473" y="68" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">电刷在电阻轨道上滑动，改变分压比</text>
+<g transform="translate(455,10)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<rect x="120" y="140" width="80" height="190" fill="#adb5bd" stroke="#343a40" stroke-width="1.5" rx="0"/>
+<rect x="152" y="148" width="16" height="176" fill="#ffffff" stroke="#343a40" stroke-width="1.5" rx="0"/>
+<rect x="163" y="152" width="5" height="168" fill="#b08968" stroke="#b08968" stroke-width="1.5" rx="0"/>
+<rect x="95" y="72" width="160" height="30" fill="#ffe066" stroke="#f08c00" stroke-width="1.5" rx="3"/>
+<rect x="152" y="102" width="16" height="94" fill="#868e96" stroke="#495057" stroke-width="1.5" rx="0"/>
+<rect x="140" y="196" width="40" height="18" fill="#f08c00" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="158" y="200" width="10" height="10" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="140" y="276" width="40" height="18" fill="none" stroke="#e8590c" stroke-width="1.2" rx="0" stroke-dasharray="5,4"/>
+<polyline points="219.0,102.0 237.0,102.0 237.0,118.3 219.0,134.6 237.0,150.9 219.0,167.1 237.0,183.4 219.0,199.7 237.0,216.0 219.0,232.3 237.0,248.6 219.0,264.9 237.0,281.1 219.0,297.4 237.0,313.7 219.0,330.0 237.0,330.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<rect x="138" y="330" width="8" height="16" fill="#ffd43b" stroke="#e67700" stroke-width="1.5" rx="0"/>
+<rect x="160" y="330" width="8" height="16" fill="#ffd43b" stroke="#e67700" stroke-width="1.5" rx="0"/>
+<rect x="182" y="330" width="8" height="16" fill="#ffd43b" stroke="#e67700" stroke-width="1.5" rx="0"/>
+<text x="242" y="186" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">滑片 / 电刷</text>
+<text x="18" y="298" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">电阻轨道</text>
+<line x1="80" y1="294" x2="163" y2="294" stroke="#495057" stroke-width="1"/>
+<line x1="332" y1="196" x2="332" y2="276" stroke="#c92a2a" stroke-width="1.5" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<line x1="324" y1="196" x2="340" y2="196" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="324" y1="276" x2="340" y2="276" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="342" y="236.0" font-size="12" fill="#c92a2a" dominant-baseline="middle">行程</text>
+<text x="244" y="100" font-size="12" text-anchor="start" font-weight="normal" fill="#495057">回位弹簧</text>
+<text x="215" y="376" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">三只引脚接分压电路 → ADC；有机械磨损</text>
+</g>
+<rect x="900" y="10" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="918" y="44" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">③ 杠杆 + 角度传感器</text>
+<text x="918" y="68" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">直线按压变成转角</text>
+<g transform="translate(900,10)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<line x1="95" y1="300" x2="335" y2="240" stroke="#adb5bd" stroke-width="12" stroke-linecap="round"/>
+<line x1="95" y1="300" x2="335" y2="282" stroke="#495057" stroke-width="12" stroke-linecap="round"/>
+<rect x="280" y="264" width="70" height="16" fill="#ffe066" stroke="#f08c00" stroke-width="1.5" rx="3"/>
+<polygon points="70,330 120,330 95,318" fill="#868e96"/>
+<circle cx="95" cy="300" r="24" fill="#74c0fc" stroke="#1971c2" stroke-width="2"/>
+<text x="95" y="305" font-size="12" text-anchor="middle" font-weight="bold" fill="#1864ab">角度</text>
+<text x="150" y="357" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">角度传感器</text>
+<polyline points="223.0,291.0 237.0,291.0 237.0,293.8 223.0,296.6 237.0,299.4 223.0,302.1 237.0,304.9 223.0,307.7 237.0,310.5 223.0,313.3 237.0,316.1 223.0,318.9 237.0,321.6 223.0,324.4 237.0,327.2 223.0,330.0 237.0,330.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<text x="278" y="324" font-size="12" text-anchor="end" font-weight="normal" fill="#495057">按压面</text>
+<path d="M362,236 Q384,256 362,276" fill="none" stroke="#c92a2a" stroke-width="1.8" marker-end="url(#arrR)"/>
+<text x="366" y="222" font-size="12" fill="#c92a2a">行程＝弧长</text>
+<text x="262" y="360" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">回中弹簧</text>
+<text x="215" y="384" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#495057">浅色为松手位置，深色为按下后；传感器可用电位器或霍尔角度芯片（如 AS5600）</text>
+</g>
+<rect x="10" y="435" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="28" y="469" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">④ 力敏电阻 + 弹簧（测力）</text>
+<text x="28" y="493" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">弹簧把行程换成力，FSR 阻值随压力下降</text>
+<g transform="translate(10,435)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<rect x="110" y="100" width="150" height="30" fill="#ffe066" stroke="#f08c00" stroke-width="1.5" rx="3"/>
+<rect x="170" y="130" width="30" height="170" fill="#ced4da" stroke="#495057" stroke-width="1.5" rx="0"/>
+<polyline points="136.0,130.0 154.0,130.0 154.0,142.1 136.0,154.3 154.0,166.4 136.0,178.6 154.0,190.7 136.0,202.9 154.0,215.0 136.0,227.1 154.0,239.3 136.0,251.4 154.0,263.6 136.0,275.7 154.0,287.9 136.0,300.0 154.0,300.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="216.0,130.0 234.0,130.0 234.0,142.1 216.0,154.3 234.0,166.4 216.0,178.6 234.0,190.7 216.0,202.9 234.0,215.0 216.0,227.1 234.0,239.3 216.0,251.4 234.0,263.6 216.0,275.7 234.0,287.9 216.0,300.0 234.0,300.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<rect x="120" y="300" width="130" height="14" fill="#e599f7" stroke="#862e9c" stroke-width="1.5" rx="0"/>
+<line x1="250" y1="307" x2="330" y2="307" stroke="#e599f7" stroke-width="14"/>
+<line x1="250" y1="307" x2="330" y2="307" stroke="#862e9c" stroke-width="1.5" stroke-dasharray="2,3"/>
+<line x1="300" y1="100" x2="300" y2="170" stroke="#c92a2a" stroke-width="1.5" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<line x1="292" y1="100" x2="308" y2="100" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="292" y1="170" x2="308" y2="170" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="310" y="135.0" font-size="12" fill="#c92a2a" dominant-baseline="middle">行程</text>
+<text x="185" y="340" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">力敏电阻（薄膜）</text>
+<text x="336" y="311" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">→ 分压</text>
+<text x="208" y="220" font-size="12" text-anchor="start" font-weight="normal" fill="#495057">刚性压柱</text>
+<text x="128" y="290" font-size="12" text-anchor="end" font-weight="normal" fill="#495057">弹簧</text>
+<text x="215" y="397" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">输出跟压力走，不直接读位移</text>
+</g>
+<rect x="455" y="435" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="473" y="469" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">⑤ PCB 线圈 + 金属片（电感式）</text>
+<text x="473" y="493" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">金属片靠近，线圈电感变化；线圈就是 PCB 走线</text>
+<g transform="translate(455,435)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<rect x="140" y="110" width="110" height="60" fill="#ced4da" stroke="#495057" stroke-width="1.5" rx="0"/>
+<rect x="130" y="170" width="130" height="10" fill="#ffd43b" stroke="#e67700" stroke-width="1.5" rx="0"/>
+<polyline points="141.0,180.0 159.0,180.0 159.0,190.3 141.0,200.6 159.0,210.9 141.0,221.1 159.0,231.4 141.0,241.7 159.0,252.0 141.0,262.3 159.0,272.6 141.0,282.9 159.0,293.1 141.0,303.4 159.0,313.7 141.0,324.0 159.0,324.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="231.0,180.0 249.0,180.0 249.0,190.3 231.0,200.6 249.0,210.9 231.0,221.1 249.0,231.4 231.0,241.7 249.0,252.0 231.0,262.3 249.0,272.6 231.0,282.9 249.0,293.1 231.0,303.4 249.0,313.7 231.0,324.0 249.0,324.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<rect x="172" y="324" width="6" height="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="182" y="324" width="6" height="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="192" y="324" width="6" height="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="202" y="324" width="6" height="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="212" y="324" width="6" height="6" fill="#e8590c" stroke="#e8590c" stroke-width="1.5" rx="0"/>
+<rect x="300" y="312" width="36" height="18" fill="#212529" stroke="#212529" stroke-width="1.5" rx="0"/>
+<text x="318" y="325" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">LDC</text>
+<line x1="285" y1="180" x2="285" y2="324" stroke="#c92a2a" stroke-width="1.5" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<line x1="277" y1="180" x2="293" y2="180" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="277" y1="324" x2="293" y2="324" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="295" y="252.0" font-size="12" fill="#c92a2a" dominant-baseline="middle">间距 d</text>
+<circle cx="345" cy="120" r="30" fill="none" stroke="#e8590c" stroke-width="2"/>
+<circle cx="345" cy="120" r="22" fill="none" stroke="#e8590c" stroke-width="2"/>
+<circle cx="345" cy="120" r="14" fill="none" stroke="#e8590c" stroke-width="2"/>
+<circle cx="345" cy="120" r="6" fill="none" stroke="#e8590c" stroke-width="2"/>
+<text x="345" y="168" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">线圈俯视</text>
+<text x="125" y="178" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">金属片</text>
+<text x="215" y="356" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">PCB 走线线圈（剖面）</text>
+<text x="215" y="397" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">无触点、无磁铁；原始输出随距离非线性</text>
+</g>
+<rect x="900" y="435" width="430" height="410" fill="#ffffff" stroke="#ced4da" stroke-width="1.5" rx="8"/>
+<text x="918" y="469" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">⑥ 平行板电极（电容式）</text>
+<text x="918" y="493" font-size="12.5" text-anchor="start" font-weight="normal" fill="#495057">极板间距变化，电容 C = εA/d</text>
+<g transform="translate(900,435)">
+<rect x="20" y="330" width="390" height="16" fill="#8ce99a" stroke="#2b8a3e" stroke-width="1.5" rx="0"/>
+<text x="404" y="342" font-size="11" text-anchor="end" font-weight="normal" fill="#1b4d24">PCB</text>
+<rect x="140" y="110" width="110" height="50" fill="#ced4da" stroke="#495057" stroke-width="1.5" rx="0"/>
+<rect x="125" y="160" width="140" height="8" fill="#4dabf7" stroke="#1971c2" stroke-width="1.5" rx="0"/>
+<line x1="170" y1="172" x2="170" y2="320" stroke="#74c0fc" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="195" y1="172" x2="195" y2="320" stroke="#74c0fc" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="220" y1="172" x2="220" y2="320" stroke="#74c0fc" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="245" y1="172" x2="245" y2="320" stroke="#74c0fc" stroke-width="1.2" stroke-dasharray="4,4"/>
+<polyline points="141.0,168.0 155.0,168.0 155.0,179.1 141.0,190.3 155.0,201.4 141.0,212.6 155.0,223.7 141.0,234.9 155.0,246.0 141.0,257.1 155.0,268.3 141.0,279.4 155.0,290.6 141.0,301.7 155.0,312.9 141.0,324.0 155.0,324.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="235.0,168.0 249.0,168.0 249.0,179.1 235.0,190.3 249.0,201.4 235.0,212.6 249.0,223.7 235.0,234.9 249.0,246.0 235.0,257.1 249.0,268.3 235.0,279.4 249.0,290.6 235.0,301.7 249.0,312.9 235.0,324.0 249.0,324.0" fill="none" stroke="#868e96" stroke-width="2" stroke-linejoin="round"/>
+<rect x="125" y="324" width="140" height="6" fill="#4dabf7" stroke="#1971c2" stroke-width="1.5" rx="0"/>
+<rect x="300" y="312" width="36" height="18" fill="#212529" stroke="#212529" stroke-width="1.5" rx="0"/>
+<text x="318" y="325" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">FDC</text>
+<line x1="285" y1="168" x2="285" y2="324" stroke="#c92a2a" stroke-width="1.5" marker-start="url(#arrR)" marker-end="url(#arrR)"/>
+<line x1="277" y1="168" x2="293" y2="168" stroke="#c92a2a" stroke-width="1.5"/>
+<line x1="277" y1="324" x2="293" y2="324" stroke="#c92a2a" stroke-width="1.5"/>
+<text x="295" y="246.0" font-size="12" fill="#c92a2a" dominant-baseline="middle">间距 d</text>
+<text x="120" y="167" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">动极板</text>
+<text x="195" y="356" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">PCB 电极</text>
+<text x="215" y="397" font-size="12" text-anchor="middle" font-weight="normal" fill="#495057">无触点；C 与 d 成反比，需要换算</text>
+</g>
+</svg>

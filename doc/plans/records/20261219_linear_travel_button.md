@@ -1,7 +1,7 @@
 ---
 title: PCB 上线性有行程按钮的实现方案
 summary: 梳理在 PCB 上做出带行程、能连续读出开度的按钮的各种方案
-status: Idea          # Idea / Draft / Locked / Done
+status: Done          # Idea / Draft / Locked / Done
 class:                # S / M / L（成稿时填）
 type: research        # research（研究类，走 gsw-research）或留空（实现类）
 language: zh
@@ -30,3 +30,5 @@ mr:                   # gsw-ship 开完 MR/PR 后填链接
 ## Steps
 
 ## Result
+
+2026-12-19 完成[调研报告](../../research/202612192208_线性有行程按钮方案调研.md)，盘点 11 种方案，附[六种测量原理示意图](../../research/202612192208_线性有行程按钮方案调研/原理示意图.png)。未做选型，取舍留给 gsw-plan。
