@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="825" viewBox="0 0 1400 825" role="img" aria-labelledby="title desc">
+<title id="title">油门和制动磁轴怎样固定、怎样测量</title>
+<desc id="desc">磁轴卡在上层定位板，两个塑料定位脚插入下层主板小孔。主板背面焊霍尔芯片，感应点对准轴心磁铁。右侧对比定位板方孔和主板的圆孔。</desc>
+<defs>
+<style>text{font-family:"Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;fill:#132f43;font-size:21px}.head{font-weight:700;font-size:37px}.sub{font-weight:700;font-size:25px}.small{font-size:18px;fill:#4d6675}.a{fill:#04736b}.n{font-family:Arial,sans-serif;font-weight:700}.light{fill:white}.label{font-size:20px;font-weight:600}.guide{stroke:#718996;stroke-width:2;fill:none;stroke-linejoin:round}.outline{stroke:#1b364a;stroke-width:2.5;stroke-linejoin:round}.ctr{text-anchor:middle}.dim{stroke:#2b586e;stroke-width:1.8;fill:none}</style>
+<pattern id="p" patternUnits="userSpaceOnUse" width="10" height="10"><path d="M0 10L10 0" stroke="#5f8295" stroke-width="1.4"/></pattern>
+</defs>
+<rect width="1400" height="825" fill="#f1f6f7"/>
+<path d="M46 41v45" stroke="#0d9787" stroke-width="9"/>
+<text x="72" y="76" class="head">磁轴怎么装到仪表盘上</text>
+<text x="1354" y="72" text-anchor="end" class="small">油门与制动各装一套　 /　 佳达隆磁玉轴 Pro</text>
+<rect x="40" y="118" width="752" height="596" fill="white" rx="18"/>
+<text x="71" y="169" class="sub">单键剖面</text>
+<text x="745" y="168" text-anchor="end" class="small">上方是手指一侧</text>
+<path d="M307 191V654" stroke="#1a9587" stroke-width="1.7" stroke-dasharray="6 6"/>
+<g class="outline">
+<path d="M174 260L189 216Q191 209 204 209 Q310 221 410 209Q421 209 424 217L440 260L440 275H174Z" fill="#193b50"/>
+<path d="M289 275V326H265V351H349V326H325V275" fill="#d5e1e8"/>
+<path d="M206 404L226 318H271V351H247V427H368V351H343V318H388L408 404V532H206Z" fill="#beece1"/>
+<path d="M194 399H220V451L198 440H192L206 476V532H230V470M420 399H394V451L416 440H422L408 476V532H384V470" fill="#81cebd"/>
+<path d="M251 352L231 361L256 373L231 385L256 397L231 409L256 421L231 433L255 445L231 457L256 469L231 481L254 495H360L383 481L358 469L383 457L358 445L383 433L358 421L383 409L358 397L383 385L358 373L383 361L363 352" fill="none" stroke="#45697a" stroke-width="4"/>
+<rect x="278" y="351" width="58" height="75" fill="#eef5fb" rx="5"/>
+<path d="M103 406H206V436H103ZM408 406H511V436H408Z" fill="#d5e3e9"/>
+<path d="M103 406H206V436H103ZM408 406H511V436H408Z" fill="url(#p)" stroke="none"/>
+<path d="M103 532H220V557H103ZM241 532H373V557H241ZM394 532H511V557H394Z" fill="#168b7d"/>
+<path d="M222 532V575L230 584L239 575V532M375 532V575L384 584L392 575V532" fill="#98d9cb"/>
+<path d="M271 562H343V598H271Z" fill="#1b364a"/>
+<path d="M254 557H276V570H254ZM338 557H360V570H338Z" fill="#edb365" stroke-width="1.7"/>
+</g>
+<rect x="282" y="354" width="50" height="34" fill="#527f9c"/><rect x="282" y="388" width="50" height="34" fill="#e77152"/>
+<text x="307" y="379" class="ctr light n">S</text><text x="307" y="413" class="ctr light n">N</text>
+<path d="M307 440V481" stroke="#0d887a" stroke-width="5"/><path d="M297 476H317L307 490Z" fill="#0d887a"/>
+<circle cx="307" cy="576" r="5" fill="#f1b664"/>
+<path class="guide" d="M432 249H525M336 382H408L461 338H525M488 421H525M490 545H525M347 587L431 628H525"/>
+<path class="guide" d="M230 578L187 623H89"/>
+<text x="540" y="243" class="label">键帽</text>
+<text x="540" y="271" class="small">下压约 3.5 mm</text>
+<text x="540" y="333" class="label">随轴芯移动的磁铁</text>
+<text x="540" y="361" class="small">N 极朝向 PCB</text>
+<text x="540" y="416" class="label">定位板</text>
+<text x="540" y="445" class="small">卡住轴体，承受按压力</text>
+<text x="540" y="534" class="label a">主 PCB</text>
+<text x="540" y="563" class="small">轴心下保留板材</text>
+<text x="540" y="621" class="label">模拟霍尔芯片</text>
+<text x="540" y="651" class="small">背面焊接，对准磁铁</text>
+<text x="88" y="657" class="label">塑料定位脚</text>
+<text x="88" y="683" class="small">穿孔，免焊</text>
+<rect x="815" y="118" width="545" height="287" fill="white" rx="18"/>
+<text x="845" y="169" class="sub">上层 · 定位板</text>
+<rect x="859" y="204" width="162" height="162" fill="#d6e3ea" stroke="#6e8998" stroke-width="2" rx="6"/>
+<rect x="884" y="229" width="112" height="112" fill="white" stroke="#3e5f71" stroke-width="2"/>
+<path d="M884 269V300M996 269V300" stroke="#138577" stroke-width="6"/>
+<text x="940" y="294" class="ctr label">方孔</text>
+<text x="1050" y="243" class="label">14 × 14 mm 开窗</text>
+<text x="1050" y="280">板厚约 1.5 mm</text>
+<text x="1050" y="323" class="small">可先做一块双孔小板，</text>
+<text x="1050" y="352" class="small">用支柱固定在主板上方。</text>
+<rect x="815" y="426" width="545" height="288" fill="white" rx="18"/>
+<text x="845" y="477" class="sub">下层 · PCB 背面</text>
+<rect x="859" y="513" width="162" height="162" fill="#c6ece3" stroke="#138577" stroke-width="2" rx="6"/>
+<path d="M870 594H1010M940 523V627" stroke="#177f76" stroke-width="1.5" stroke-dasharray="4 5"/>
+<g fill="white" stroke="#12796f" stroke-width="2.5"><circle cx="889.2" cy="594" r="8.5"/><circle cx="990.8" cy="594" r="8.5"/></g>
+<g fill="#d89641"><rect x="927" y="573" width="8" height="16"/><rect x="945" y="573" width="8" height="16"/><rect x="936" y="600" width="8" height="16"/></g>
+<rect x="922" y="584" width="36" height="20" rx="3" fill="#1b364a"/><circle cx="940" cy="594" r="3" fill="#f4ca85"/>
+<path class="dim" d="M889.2 612V646M990.8 612V646M889.2 637H990.8"/><path fill="#2b586e" d="M889.2 637l8 -4v8z M990.8 637l-8 -4v8z"/>
+<text x="940" y="663" class="ctr small">10.16 mm</text>
+<text x="1050" y="548" class="label">2 个 Ø1.70 mm 定位孔</text>
+<text x="1050" y="585">板厚先取 1.2 mm</text>
+<text x="1050" y="628" class="small">中间焊 DRV5055A3。</text>
+<text x="1050" y="657" class="small">两颗轴、两颗芯片，各测一路。</text>
+<text x="45" y="766" class="small">安装原理示意，未按比例绘制。开孔依据佳达隆规格书第 4、7 页，试装后再定板间距。焊盘和感应点按 TI 封装图核对。</text>
+<text x="1354" y="767" text-anchor="end" class="small a">硬件草案　 /　 05</text>
+</svg>
