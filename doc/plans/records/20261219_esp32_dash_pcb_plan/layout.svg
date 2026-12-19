@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240mm" height="168mm" viewBox="0 0 1440 1008">
+<title>车辆动力学桌面仪表盘 · 主板正视布局提案</title>
+<desc>从操作者正面看 208 毫米宽、106 毫米深的主板，接口朝后。左侧霍尔方向旋钮，中央四孔液晶屏及八灯换挡条，前缘序列挡杆，右侧独立刹车和油门磁轴。虚线标示背面器件及预留空间。</desc>
+<defs>
+  <style>
+    text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;fill:#18313f;font-size:21px}
+    .title{font-size:40px;font-weight:bold}
+    .strong{font-weight:bold}
+    .sub{font-size:19px;fill:#4d6774}
+    .onboard{fill:#f5faf9;font-weight:bold}
+    .fine{font-size:17px;fill:#bdd4d7}
+    .bright{fill:#62e2c5}
+    .dim{stroke:#507483;stroke-width:1.6;fill:none}
+    .hidden{stroke:#8ab2be;stroke-width:2;stroke-dasharray:7 6;fill:#244253}
+    .tech{font-family:Consolas,"Microsoft YaHei",sans-serif}
+  </style>
+  <g id="fix"><circle r="20" fill="#b7c9ce" stroke="#496677" stroke-width="2"/><circle r="10" fill="#f2f5f6" stroke="#142e3a" stroke-width="2"/></g>
+  <g id="post"><circle r="15" fill="#d4aa5d"/><circle r="9" fill="#192f3e"/><path d="M-5 0h10M0 -5v10" stroke="#f6ddaa" stroke-width="2"/></g>
+  <g id="light"><rect x="-18" y="-12" width="36" height="24" rx="5" stroke="#0e222c" stroke-width="3"/><path d="M-11 -6 h22" stroke="white" stroke-opacity=".65" stroke-width="3"/></g>
+  <g id="key">
+    <rect x="-57" y="-57" width="114" height="114" rx="12" fill="#0b1d28" stroke="#668894" stroke-width="2"/>
+    <rect x="-51" y="-51" width="102" height="102" rx="10" />
+    <rect x="-44" y="-46" width="88" height="85" rx="9" fill="#fcfffe" fill-opacity=".25"/>
+  </g>
+  <g id="contact"><circle r="5.6" fill="#c8ad72"/><circle r="2.5" fill="#182c37"/></g>
+</defs>
+<rect width="1440" height="1008" fill="#f4f7f7"/>
+<rect x="64" y="42" width="9" height="46" fill="#008974"/>
+<text x="94" y="79" class="title">桌面驾驶仪表盘</text>
+<text x="458" y="76" style="font-size:24px">PCB 正视布局提案</text>
+<text x="1360" y="76" text-anchor="end" class="sub">硬件草案　01　/　单位 mm</text>
+<path d="M64 110 H1376" stroke="#becdd0" stroke-width="2"/>
+<text x="720" y="152" text-anchor="middle" class="sub">后缘　·　线缆朝外</text>
+<g transform="translate(96 182)">
+  <rect width="1248" height="636" rx="32" fill="#162f3c" stroke="#091d28" stroke-width="3"/>
+  <rect x="12" y="12" width="1224" height="612" rx="24" fill="none" stroke="#405967" stroke-width="1.5"/>
+  <use xlink:href="#fix" x="36" y="36"/><use xlink:href="#fix" x="1212" y="36"/>
+  <use xlink:href="#fix" x="36" y="600"/><use xlink:href="#fix" x="1212" y="600"/>
+  <g text-anchor="middle">
+    <rect x="126" y="-37" width="108" height="153" rx="5" class="hidden"/>
+    <path d="M136 -9v-18h18v18h18v-18h18v18h18v-18h17" fill="none" stroke="#dfb85d" stroke-width="4"/>
+    <path d="M127 0H234" stroke="#8ab2be" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="180" y="43" class="onboard tech">ESP32</text><text x="180" y="72" class="onboard tech">S3</text>
+    <text x="180" y="146" class="fine">背面主控 · 天线外伸</text>
+    <rect x="293" y="-6" width="74" height="52" rx="5" fill="#b5c8cf" stroke="#0f212d" stroke-width="3"/>
+    <rect x="301" y="0" width="58" height="15" rx="7.5" fill="#142936"/>
+    <text x="330" y="76" class="fine">J1 供电</text>
+    <rect x="423" y="24" width="402" height="61" rx="14" fill="#0d222e"/>
+    <use xlink:href="#light" fill="#44d6ac" x="435" y="54"/><use xlink:href="#light" fill="#44d6ac" x="489" y="54"/>
+    <use xlink:href="#light" fill="#44d6ac" x="543" y="54"/><use xlink:href="#light" fill="#44d6ac" x="597" y="54"/>
+    <use xlink:href="#light" fill="#ffbe63" x="651" y="54"/><use xlink:href="#light" fill="#ffbe63" x="705" y="54"/>
+    <use xlink:href="#light" fill="#ff7967" x="759" y="54"/><use xlink:href="#light" fill="#ff7967" x="813" y="54"/>
+    <g fill="#e3e9e7" stroke="#95adb4" stroke-width="2">
+      <rect x="984" y="-2" width="48" height="52" rx="3"/><rect x="1110" y="-2" width="60" height="52" rx="3"/>
+    </g>
+    <g fill="#385263"><path d="M992 8h32v11h-32z M1118 8h44v11h-44z"/></g>
+    <use xlink:href="#contact" x="996" y="35"/><use xlink:href="#contact" x="1008" y="35"/><use xlink:href="#contact" x="1020" y="35"/>
+    <use xlink:href="#contact" x="1122" y="35"/><use xlink:href="#contact" x="1134" y="35"/><use xlink:href="#contact" x="1146" y="35"/><use xlink:href="#contact" x="1158" y="35"/>
+    <text x="1008" y="82" class="fine">J3 方向</text><text x="1140" y="82" class="fine">J4 踏板</text>
+    <rect x="355.8" y="108" width="536.4" height="336" rx="9" fill="#375366" stroke="#79939e" stroke-width="2.5"/>
+    <use xlink:href="#post" x="373.8" y="126"/><use xlink:href="#post" x="874.2" y="126"/>
+    <use xlink:href="#post" x="373.8" y="426"/><use xlink:href="#post" x="874.2" y="426"/>
+    <rect x="433" y="121" width="416" height="310" rx="5" fill="#081924"/>
+    <rect x="446.6" y="130.2" width="388.8" height="291.6" rx="4" fill="#112b39" stroke="#4f8389" stroke-width="2"/>
+    <text x="641" y="221" style="font-size:32px" class="onboard">3.2 英寸横屏</text>
+    <text x="641" y="268" class="bright tech" style="font-size:26px">HS32B01A</text>
+    <path d="M520 296h242" stroke="#35606d" stroke-width="2"/>
+    <text x="641" y="337" class="onboard">320 × 240　·　四线 SPI</text>
+    <text x="641" y="376" class="fine">四柱孔距 83.4 × 50</text>
+    <rect x="310" y="135" width="28" height="162" rx="4" fill="#0b1d28" stroke="#8aa5b1" stroke-width="2"/>
+    <path d="M327 145 l40 59 v141 l-40 -60z" fill="#d9af60" fill-opacity=".28" stroke="#d9af60" stroke-width="1.5"/>
+    <g transform="translate(324 147.42)">
+      <use xlink:href="#contact"/><use xlink:href="#contact" y="15.24"/><use xlink:href="#contact" y="30.48"/>
+      <use xlink:href="#contact" y="45.72"/><use xlink:href="#contact" y="60.96"/><use xlink:href="#contact" y="76.2"/>
+      <use xlink:href="#contact" y="91.44"/><use xlink:href="#contact" y="106.68"/><use xlink:href="#contact" y="121.92"/>
+      <use xlink:href="#contact" y="137.16"/>
+    </g>
+    <text x="324" y="122" class="fine tech">J2</text><text x="400" y="280" class="fine tech">CN2</text>
+    <g transform="translate(180 408)">
+      <circle r="156" fill="none" stroke="#7d9ca6" stroke-dasharray="5 8" stroke-width="2"/>
+      <path d="M-101.12 101.12 A143 143 0 1 1 101.12 101.12" stroke="#4ad3b9" stroke-width="5" fill="none"/>
+      <circle r="126" fill="#071d29" stroke="#8cabb2" stroke-width="4"/>
+      <circle r="115" fill="#223e4b" stroke="#476475" stroke-width="11" stroke-dasharray="3 7"/>
+      <circle r="95" fill="#102834"/>
+      <path d="M0 -118V-80" stroke="#6af9d8" stroke-width="9" stroke-linecap="round"/>
+      <text y="-5" class="onboard" style="font-size:29px">方向</text>
+      <text y="32" class="fine">连续霍尔</text>
+      <text y="154" class="bright">±135°</text>
+    </g>
+    <text x="180" y="601" class="fine">旋钮 Ø42　·　手动回正</text>
+    <g transform="translate(1074 408)">
+      <rect x="-137" y="-88" width="274" height="176" rx="16" class="hidden"/>
+      <use xlink:href="#key" x="-66" fill="#f18a74"/><use xlink:href="#key" x="66" fill="#5bd2b5"/>
+      <text x="-66" y="5" class="strong">刹车</text><text x="66" y="5" class="strong">油门</text>
+      <path d="M-66 -104v-23 M66 -104v-23 M-66 -115H66" stroke="#91b8bd" fill="none" stroke-width="2"/>
+      <text y="-139" class="fine">键心距 22</text>
+      <text y="125" class="onboard">双路独立磁轴</text>
+      <text y="159" class="fine">背面各一颗霍尔传感器</text>
+    </g>
+    <g transform="translate(810 546)">
+      <rect x="-43" y="-77" width="86" height="154" rx="21" fill="#0b202b" stroke="#628493" stroke-width="2"/>
+      <path d="M0 -64V64" stroke="#536e78" stroke-width="13" stroke-linecap="round"/>
+      <circle r="32" stroke="#cdd9de" fill="#46616d" stroke-width="4"/><circle r="22" fill="#162f3c"/>
+      <path d="M-9 -47l9 -9 9 9M-9 47l9 9 9 -9" stroke="#f9be65" stroke-width="4" fill="none"/>
+      <text x="-64" y="7" class="onboard" text-anchor="end">序列挡杆</text>
+      <text x="-64" y="38" class="fine" text-anchor="end">松手回中</text>
+      <text x="58" y="-43" class="fine" text-anchor="start">推 −</text>
+      <text x="58" y="61" class="fine" text-anchor="start">拉 +</text>
+    </g>
+    <rect x="366" y="488" width="214" height="100" rx="9" stroke="#547382" stroke-width="2" fill="none" stroke-dasharray="3 7"/>
+    <text x="473" y="534" class="fine">预留面板区</text><text x="473" y="564" class="fine">暂不放控件</text>
+  </g>
+  <path class="dim" d="M-11 0H-55M-11 636H-55M-42 0V636M-50 8l16 -16M-50 644l16 -16"/>
+  <text text-anchor="middle" transform="translate(-54 318)rotate(-90)" class="tech">106</text>
+  <path class="dim" d="M0 647V699M1248 647V699M0 682H573M675 682H1248M-8 690l16 -16M1240 690l16 -16"/>
+  <text x="624" y="690" class="tech" text-anchor="middle" style="font-size:25px">208</text>
+</g>
+<path d="M64 907H1376" stroke="#becdd0" stroke-width="2"/>
+<text x="72" y="955" class="sub">前缘靠近操作者　·　虚线为背面投影或预留空间</text>
+<text x="1366" y="955" text-anchor="end" class="sub">尺寸供试摆，接口和开窗以样件为准</text>
+</svg>
