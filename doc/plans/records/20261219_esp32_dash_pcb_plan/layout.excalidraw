@@ -1,12 +1,12 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://excalidraw.com",
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
   "elements": [
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1901,
+      "version": 2,
+      "versionNonce": 1434991410,
       "isDeleted": false,
       "id": "caption-1",
       "fillStyle": "solid",
@@ -28,14 +28,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a0"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1902,
+      "version": 2,
+      "versionNonce": 1385285870,
       "isDeleted": false,
       "id": "caption-2",
       "fillStyle": "solid",
@@ -57,7 +58,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 42,
@@ -68,12 +69,14 @@
       "containerId": null,
       "originalText": "桌面驾驶仪表盘",
       "lineHeight": 1.15,
-      "baseline": 38
+      "baseline": 38,
+      "index": "a1",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1903,
+      "version": 2,
+      "versionNonce": 788399346,
       "isDeleted": false,
       "id": "caption-3",
       "fillStyle": "solid",
@@ -95,7 +98,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 29,
@@ -106,12 +109,14 @@
       "containerId": null,
       "originalText": "PCB 正视布局",
       "lineHeight": 1.15,
-      "baseline": 26
+      "baseline": 26,
+      "index": "a2",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1904,
+      "version": 2,
+      "versionNonce": 1267104558,
       "isDeleted": false,
       "id": "caption-4",
       "fillStyle": "solid",
@@ -133,7 +138,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 22,
@@ -144,12 +149,14 @@
       "containerId": null,
       "originalText": "硬件草案   /   08      ·      单位 mm",
       "lineHeight": 1.15,
-      "baseline": 20
+      "baseline": 20,
+      "index": "a3",
+      "autoResize": true
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1905,
+      "version": 2,
+      "versionNonce": 1922340530,
       "isDeleted": false,
       "id": "caption-5",
       "fillStyle": "solid",
@@ -171,7 +178,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -188,12 +195,13 @@
           1575,
           0
         ]
-      ]
+      ],
+      "index": "a4"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1906,
+      "version": 2,
+      "versionNonce": 531293550,
       "isDeleted": false,
       "id": "caption-6",
       "fillStyle": "solid",
@@ -215,7 +223,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 21,
@@ -226,12 +234,14 @@
       "containerId": null,
       "originalText": "后缘    /    线缆朝外",
       "lineHeight": 1.15,
-      "baseline": 19
+      "baseline": 19,
+      "index": "a5",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1907,
+      "version": 2,
+      "versionNonce": 821227634,
       "isDeleted": false,
       "id": "base-7",
       "fillStyle": "solid",
@@ -256,14 +266,15 @@
         "value": 35
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a6"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1908,
+      "version": 2,
+      "versionNonce": 1078462382,
       "isDeleted": false,
       "id": "base-8",
       "fillStyle": "solid",
@@ -288,14 +299,15 @@
         "value": 28
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a7"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1909,
+      "version": 2,
+      "versionNonce": 1306530354,
       "isDeleted": false,
       "id": "base-9",
       "fillStyle": "solid",
@@ -317,14 +329,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a8"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1910,
+      "version": 2,
+      "versionNonce": 226943470,
       "isDeleted": false,
       "id": "base-10",
       "fillStyle": "solid",
@@ -346,14 +359,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "a9"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1911,
+      "version": 2,
+      "versionNonce": 474151922,
       "isDeleted": false,
       "id": "base-11",
       "fillStyle": "solid",
@@ -375,14 +389,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aA"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1912,
+      "version": 2,
+      "versionNonce": 2054190126,
       "isDeleted": false,
       "id": "base-12",
       "fillStyle": "solid",
@@ -404,14 +419,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aB"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1913,
+      "version": 2,
+      "versionNonce": 2049093042,
       "isDeleted": false,
       "id": "base-13",
       "fillStyle": "solid",
@@ -433,14 +449,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aC"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1914,
+      "version": 2,
+      "versionNonce": 820887150,
       "isDeleted": false,
       "id": "base-14",
       "fillStyle": "solid",
@@ -462,14 +479,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aD"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1915,
+      "version": 2,
+      "versionNonce": 1822828402,
       "isDeleted": false,
       "id": "base-15",
       "fillStyle": "solid",
@@ -491,14 +509,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aE"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1916,
+      "version": 2,
+      "versionNonce": 902283438,
       "isDeleted": false,
       "id": "base-16",
       "fillStyle": "solid",
@@ -520,14 +539,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aF"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1917,
+      "version": 2,
+      "versionNonce": 1007970610,
       "isDeleted": false,
       "id": "esp32-17",
       "fillStyle": "solid",
@@ -552,14 +572,15 @@
         "value": 7
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aG"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1918,
+      "version": 2,
+      "versionNonce": 212302574,
       "isDeleted": false,
       "id": "esp32-18",
       "fillStyle": "solid",
@@ -581,7 +602,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -634,12 +655,13 @@
           105,
           -27.300000000000004
         ]
-      ]
+      ],
+      "index": "aH"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1919,
+      "version": 2,
+      "versionNonce": 265581298,
       "isDeleted": false,
       "id": "esp32-19",
       "fillStyle": "solid",
@@ -661,7 +683,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -672,12 +694,14 @@
       "containerId": null,
       "originalText": "ESP32-S3",
       "lineHeight": 1.15,
-      "baseline": 18
+      "baseline": 18,
+      "index": "aI",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1920,
+      "version": 2,
+      "versionNonce": 1544940846,
       "isDeleted": false,
       "id": "esp32-20",
       "fillStyle": "solid",
@@ -699,7 +723,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 17,
@@ -710,12 +734,14 @@
       "containerId": null,
       "originalText": "背面主控",
       "lineHeight": 1.15,
-      "baseline": 15
+      "baseline": 15,
+      "index": "aJ",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1921,
+      "version": 2,
+      "versionNonce": 174933170,
       "isDeleted": false,
       "id": "usb-21",
       "fillStyle": "solid",
@@ -740,14 +766,15 @@
         "value": 7
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aK"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1922,
+      "version": 2,
+      "versionNonce": 293345134,
       "isDeleted": false,
       "id": "usb-22",
       "fillStyle": "solid",
@@ -772,14 +799,15 @@
         "value": 7
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aL"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1923,
+      "version": 2,
+      "versionNonce": 1703272050,
       "isDeleted": false,
       "id": "usb-23",
       "fillStyle": "solid",
@@ -801,7 +829,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 18,
@@ -812,12 +840,14 @@
       "containerId": null,
       "originalText": "J1  USB-C",
       "lineHeight": 1.15,
-      "baseline": 16
+      "baseline": 16,
+      "index": "aM",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1924,
+      "version": 2,
+      "versionNonce": 86178222,
       "isDeleted": false,
       "id": "shiftlights-24",
       "fillStyle": "solid",
@@ -842,14 +872,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aN"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1925,
+      "version": 2,
+      "versionNonce": 233127986,
       "isDeleted": false,
       "id": "shiftlights-25",
       "fillStyle": "solid",
@@ -874,14 +905,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aO"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1926,
+      "version": 2,
+      "versionNonce": 506696686,
       "isDeleted": false,
       "id": "shiftlights-26",
       "fillStyle": "solid",
@@ -903,7 +935,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -920,12 +952,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aP"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1927,
+      "version": 2,
+      "versionNonce": 1064462834,
       "isDeleted": false,
       "id": "shiftlights-27",
       "fillStyle": "solid",
@@ -950,14 +983,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aQ"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1928,
+      "version": 2,
+      "versionNonce": 1991697966,
       "isDeleted": false,
       "id": "shiftlights-28",
       "fillStyle": "solid",
@@ -979,7 +1013,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -996,12 +1030,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aR"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1929,
+      "version": 2,
+      "versionNonce": 557079474,
       "isDeleted": false,
       "id": "shiftlights-29",
       "fillStyle": "solid",
@@ -1026,14 +1061,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aS"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1930,
+      "version": 2,
+      "versionNonce": 2140532846,
       "isDeleted": false,
       "id": "shiftlights-30",
       "fillStyle": "solid",
@@ -1055,7 +1091,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1072,12 +1108,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aT"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1931,
+      "version": 2,
+      "versionNonce": 1632769394,
       "isDeleted": false,
       "id": "shiftlights-31",
       "fillStyle": "solid",
@@ -1102,14 +1139,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aU"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1932,
+      "version": 2,
+      "versionNonce": 614052526,
       "isDeleted": false,
       "id": "shiftlights-32",
       "fillStyle": "solid",
@@ -1131,7 +1169,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1148,12 +1186,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aV"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1933,
+      "version": 2,
+      "versionNonce": 1360172850,
       "isDeleted": false,
       "id": "shiftlights-33",
       "fillStyle": "solid",
@@ -1178,14 +1217,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aW"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1934,
+      "version": 2,
+      "versionNonce": 1886072046,
       "isDeleted": false,
       "id": "shiftlights-34",
       "fillStyle": "solid",
@@ -1207,7 +1247,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1224,12 +1264,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aX"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1935,
+      "version": 2,
+      "versionNonce": 14475506,
       "isDeleted": false,
       "id": "shiftlights-35",
       "fillStyle": "solid",
@@ -1254,14 +1295,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aY"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1936,
+      "version": 2,
+      "versionNonce": 814964526,
       "isDeleted": false,
       "id": "shiftlights-36",
       "fillStyle": "solid",
@@ -1283,7 +1325,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1300,12 +1342,13 @@
           25.19999999999996,
           0
         ]
-      ]
+      ],
+      "index": "aZ"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1937,
+      "version": 2,
+      "versionNonce": 1547170482,
       "isDeleted": false,
       "id": "shiftlights-37",
       "fillStyle": "solid",
@@ -1330,14 +1373,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "aa"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1938,
+      "version": 2,
+      "versionNonce": 427510126,
       "isDeleted": false,
       "id": "shiftlights-38",
       "fillStyle": "solid",
@@ -1359,7 +1403,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1376,12 +1420,13 @@
           25.20000000000016,
           0
         ]
-      ]
+      ],
+      "index": "ab"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1939,
+      "version": 2,
+      "versionNonce": 1170918514,
       "isDeleted": false,
       "id": "shiftlights-39",
       "fillStyle": "solid",
@@ -1406,14 +1451,15 @@
         "value": 4.8999999999999995
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ac"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1940,
+      "version": 2,
+      "versionNonce": 1785457582,
       "isDeleted": false,
       "id": "shiftlights-40",
       "fillStyle": "solid",
@@ -1435,7 +1481,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1452,12 +1498,13 @@
           25.20000000000016,
           0
         ]
-      ]
+      ],
+      "index": "ad"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1941,
+      "version": 2,
+      "versionNonce": 861695538,
       "isDeleted": false,
       "id": "lefttell-41",
       "fillStyle": "solid",
@@ -1479,7 +1526,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1520,12 +1567,13 @@
           0,
           0
         ]
-      ]
+      ],
+      "index": "ae"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1942,
+      "version": 2,
+      "versionNonce": 294536686,
       "isDeleted": false,
       "id": "righttell-42",
       "fillStyle": "solid",
@@ -1547,7 +1595,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1588,12 +1636,13 @@
           0,
           0
         ]
-      ]
+      ],
+      "index": "af"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1956,
+      "version": 2,
+      "versionNonce": 572710318,
       "isDeleted": false,
       "id": "signals-56",
       "fillStyle": "solid",
@@ -1615,7 +1664,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -1626,12 +1675,14 @@
       "containerId": null,
       "originalText": "SW2   转向灯",
       "lineHeight": 1.15,
-      "baseline": 18
+      "baseline": 18,
+      "index": "at",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1957,
+      "version": 2,
+      "versionNonce": 742759474,
       "isDeleted": false,
       "id": "signals-57",
       "fillStyle": "solid",
@@ -1656,14 +1707,15 @@
         "value": 9
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "au"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1959,
+      "version": 2,
+      "versionNonce": 1768375794,
       "isDeleted": false,
       "id": "signals-59",
       "fillStyle": "solid",
@@ -1688,14 +1740,15 @@
         "value": 6
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "av"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1958,
+      "version": 2,
+      "versionNonce": 1503066094,
       "isDeleted": false,
       "id": "signals-58",
       "fillStyle": "solid",
@@ -1717,7 +1770,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -1734,12 +1787,13 @@
           105,
           0
         ]
-      ]
+      ],
+      "index": "aw"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1960,
+      "version": 2,
+      "versionNonce": 940427822,
       "isDeleted": false,
       "id": "signals-60",
       "fillStyle": "solid",
@@ -1764,14 +1818,15 @@
         "value": 3
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "ax"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1961,
+      "version": 2,
+      "versionNonce": 1882044338,
       "isDeleted": false,
       "id": "signals-61",
       "fillStyle": "solid",
@@ -1793,7 +1848,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 21,
@@ -1804,12 +1859,14 @@
       "containerId": null,
       "originalText": "左",
       "lineHeight": 1.15,
-      "baseline": 19
+      "baseline": 19,
+      "index": "ay",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1962,
+      "version": 2,
+      "versionNonce": 1013994606,
       "isDeleted": false,
       "id": "signals-62",
       "fillStyle": "solid",
@@ -1831,7 +1888,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 21,
@@ -1842,7 +1899,9 @@
       "containerId": null,
       "originalText": "右",
       "lineHeight": 1.15,
-      "baseline": 19
+      "baseline": 19,
+      "index": "az",
+      "autoResize": true
     },
     {
       "type": "rectangle",
@@ -1872,9 +1931,10 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b00"
     },
     {
       "type": "rectangle",
@@ -1904,9 +1964,10 @@
         "value": 10.5
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b01"
     },
     {
       "type": "text",
@@ -1933,7 +1994,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -1944,12 +2005,14 @@
       "containerId": null,
       "originalText": "点火",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b02",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1970,
+      "version": 2,
+      "versionNonce": 872656238,
       "isDeleted": false,
       "id": "lcd-70",
       "fillStyle": "solid",
@@ -1974,14 +2037,15 @@
         "value": 7
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b07"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1971,
+      "version": 2,
+      "versionNonce": 1097508978,
       "isDeleted": false,
       "id": "lcd-71",
       "fillStyle": "solid",
@@ -2003,14 +2067,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b08"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1972,
+      "version": 2,
+      "versionNonce": 1581764526,
       "isDeleted": false,
       "id": "lcd-72",
       "fillStyle": "solid",
@@ -2032,14 +2097,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b09"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1973,
+      "version": 2,
+      "versionNonce": 1721813554,
       "isDeleted": false,
       "id": "lcd-73",
       "fillStyle": "solid",
@@ -2061,7 +2127,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2078,12 +2144,13 @@
           13.30000000000004,
           0
         ]
-      ]
+      ],
+      "index": "b0A"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1974,
+      "version": 2,
+      "versionNonce": 1749920238,
       "isDeleted": false,
       "id": "lcd-74",
       "fillStyle": "solid",
@@ -2105,7 +2172,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2122,12 +2189,13 @@
           0,
           13.29999999999999
         ]
-      ]
+      ],
+      "index": "b0B"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1975,
+      "version": 2,
+      "versionNonce": 1277998066,
       "isDeleted": false,
       "id": "lcd-75",
       "fillStyle": "solid",
@@ -2149,14 +2217,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0C"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1976,
+      "version": 2,
+      "versionNonce": 1629371438,
       "isDeleted": false,
       "id": "lcd-76",
       "fillStyle": "solid",
@@ -2178,14 +2247,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0D"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1977,
+      "version": 2,
+      "versionNonce": 1947559346,
       "isDeleted": false,
       "id": "lcd-77",
       "fillStyle": "solid",
@@ -2207,7 +2277,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2224,12 +2294,13 @@
           13.30000000000004,
           0
         ]
-      ]
+      ],
+      "index": "b0E"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1978,
+      "version": 2,
+      "versionNonce": 245532270,
       "isDeleted": false,
       "id": "lcd-78",
       "fillStyle": "solid",
@@ -2251,7 +2322,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2268,12 +2339,13 @@
           0,
           13.30000000000004
         ]
-      ]
+      ],
+      "index": "b0F"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1979,
+      "version": 2,
+      "versionNonce": 125951858,
       "isDeleted": false,
       "id": "lcd-79",
       "fillStyle": "solid",
@@ -2295,14 +2367,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0G"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1980,
+      "version": 2,
+      "versionNonce": 295930030,
       "isDeleted": false,
       "id": "lcd-80",
       "fillStyle": "solid",
@@ -2324,14 +2397,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0H"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1981,
+      "version": 2,
+      "versionNonce": 1924735282,
       "isDeleted": false,
       "id": "lcd-81",
       "fillStyle": "solid",
@@ -2353,7 +2427,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2370,12 +2444,13 @@
           13.29999999999984,
           0
         ]
-      ]
+      ],
+      "index": "b0I"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1982,
+      "version": 2,
+      "versionNonce": 164250350,
       "isDeleted": false,
       "id": "lcd-82",
       "fillStyle": "solid",
@@ -2397,7 +2472,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2414,12 +2489,13 @@
           0,
           13.29999999999999
         ]
-      ]
+      ],
+      "index": "b0J"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1983,
+      "version": 2,
+      "versionNonce": 19016434,
       "isDeleted": false,
       "id": "lcd-83",
       "fillStyle": "solid",
@@ -2441,14 +2517,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0K"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1984,
+      "version": 2,
+      "versionNonce": 966767918,
       "isDeleted": false,
       "id": "lcd-84",
       "fillStyle": "solid",
@@ -2470,14 +2547,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0L"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1985,
+      "version": 2,
+      "versionNonce": 2034498738,
       "isDeleted": false,
       "id": "lcd-85",
       "fillStyle": "solid",
@@ -2499,7 +2577,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2516,12 +2594,13 @@
           13.29999999999984,
           0
         ]
-      ]
+      ],
+      "index": "b0M"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1986,
+      "version": 2,
+      "versionNonce": 713875310,
       "isDeleted": false,
       "id": "lcd-86",
       "fillStyle": "solid",
@@ -2543,7 +2622,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2560,12 +2639,13 @@
           0,
           13.30000000000004
         ]
-      ]
+      ],
+      "index": "b0N"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1987,
+      "version": 2,
+      "versionNonce": 952473202,
       "isDeleted": false,
       "id": "lcd-87",
       "fillStyle": "solid",
@@ -2590,14 +2670,15 @@
         "value": 7
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0O"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 1988,
+      "version": 2,
+      "versionNonce": 1356513710,
       "isDeleted": false,
       "id": "lcd-88",
       "fillStyle": "solid",
@@ -2622,14 +2703,15 @@
         "value": 6.3
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0P"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1989,
+      "version": 2,
+      "versionNonce": 1349384242,
       "isDeleted": false,
       "id": "lcd-89",
       "fillStyle": "solid",
@@ -2651,7 +2733,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 37,
@@ -2662,12 +2744,14 @@
       "containerId": null,
       "originalText": "3.5 英寸横屏",
       "lineHeight": 1.15,
-      "baseline": 33
+      "baseline": 33,
+      "index": "b0Q",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1990,
+      "version": 2,
+      "versionNonce": 800218094,
       "isDeleted": false,
       "id": "lcd-90",
       "fillStyle": "solid",
@@ -2689,7 +2773,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 27,
@@ -2700,12 +2784,14 @@
       "containerId": null,
       "originalText": "HS35B01A    /    ILI9488",
       "lineHeight": 1.15,
-      "baseline": 24
+      "baseline": 24,
+      "index": "b0R",
+      "autoResize": true
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 1991,
+      "version": 2,
+      "versionNonce": 539238898,
       "isDeleted": false,
       "id": "lcd-91",
       "fillStyle": "solid",
@@ -2727,7 +2813,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -2744,12 +2830,13 @@
           329,
           0
         ]
-      ]
+      ],
+      "index": "b0S"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1992,
+      "version": 2,
+      "versionNonce": 2099031598,
       "isDeleted": false,
       "id": "lcd-92",
       "fillStyle": "solid",
@@ -2771,7 +2858,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 24,
@@ -2782,12 +2869,14 @@
       "containerId": null,
       "originalText": "480 × 320     ·     四线 SPI",
       "lineHeight": 1.15,
-      "baseline": 22
+      "baseline": 22,
+      "index": "b0T",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 1993,
+      "version": 2,
+      "versionNonce": 1928270770,
       "isDeleted": false,
       "id": "lcd-93",
       "fillStyle": "solid",
@@ -2809,7 +2898,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 21,
@@ -2820,12 +2909,14 @@
       "containerId": null,
       "originalText": "四柱孔距  90.52 × 51.26",
       "lineHeight": 1.15,
-      "baseline": 19
+      "baseline": 19,
+      "index": "b0U",
+      "autoResize": true
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1994,
+      "version": 2,
+      "versionNonce": 1174583406,
       "isDeleted": false,
       "id": "lcd-94",
       "fillStyle": "solid",
@@ -2847,14 +2938,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0V"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1995,
+      "version": 2,
+      "versionNonce": 452316530,
       "isDeleted": false,
       "id": "lcd-95",
       "fillStyle": "solid",
@@ -2876,14 +2968,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0W"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1996,
+      "version": 2,
+      "versionNonce": 304970414,
       "isDeleted": false,
       "id": "lcd-96",
       "fillStyle": "solid",
@@ -2905,14 +2998,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0X"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1997,
+      "version": 2,
+      "versionNonce": 226447154,
       "isDeleted": false,
       "id": "lcd-97",
       "fillStyle": "solid",
@@ -2934,14 +3028,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0Y"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1998,
+      "version": 2,
+      "versionNonce": 138802414,
       "isDeleted": false,
       "id": "lcd-98",
       "fillStyle": "solid",
@@ -2963,14 +3058,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0Z"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 1999,
+      "version": 2,
+      "versionNonce": 2129828082,
       "isDeleted": false,
       "id": "lcd-99",
       "fillStyle": "solid",
@@ -2992,14 +3088,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0a"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2000,
+      "version": 2,
+      "versionNonce": 299181870,
       "isDeleted": false,
       "id": "lcd-100",
       "fillStyle": "solid",
@@ -3021,14 +3118,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0b"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2001,
+      "version": 2,
+      "versionNonce": 2127997618,
       "isDeleted": false,
       "id": "lcd-101",
       "fillStyle": "solid",
@@ -3050,14 +3148,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0c"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2002,
+      "version": 2,
+      "versionNonce": 2135167342,
       "isDeleted": false,
       "id": "lcd-102",
       "fillStyle": "solid",
@@ -3079,14 +3178,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0d"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2003,
+      "version": 2,
+      "versionNonce": 332563570,
       "isDeleted": false,
       "id": "lcd-103",
       "fillStyle": "solid",
@@ -3108,14 +3208,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0e"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2004,
+      "version": 2,
+      "versionNonce": 735818670,
       "isDeleted": false,
       "id": "lcd-104",
       "fillStyle": "solid",
@@ -3137,7 +3238,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 17,
@@ -3148,12 +3249,14 @@
       "containerId": null,
       "originalText": "J2 / CN2",
       "lineHeight": 1.15,
-      "baseline": 15
+      "baseline": 15,
+      "index": "b0f",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2005,
+      "version": 2,
+      "versionNonce": 1470965298,
       "isDeleted": false,
       "id": "lcd-105",
       "fillStyle": "solid",
@@ -3175,7 +3278,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 17,
@@ -3186,12 +3289,14 @@
       "containerId": null,
       "originalText": "1",
       "lineHeight": 1.15,
-      "baseline": 15
+      "baseline": 15,
+      "index": "b0g",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2006,
+      "version": 2,
+      "versionNonce": 566562286,
       "isDeleted": false,
       "id": "displayheader-106",
       "fillStyle": "solid",
@@ -3213,14 +3318,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0h"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2018,
+      "version": 2,
+      "versionNonce": 606684014,
       "isDeleted": false,
       "id": "displayheader-118",
       "fillStyle": "solid",
@@ -3242,7 +3348,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 19,
@@ -3253,12 +3359,14 @@
       "containerId": null,
       "originalText": "直插",
       "lineHeight": 1.15,
-      "baseline": 17
+      "baseline": 17,
+      "index": "b0t",
+      "autoResize": true
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2019,
+      "version": 2,
+      "versionNonce": 9532018,
       "isDeleted": false,
       "id": "steering-119",
       "fillStyle": "solid",
@@ -3280,14 +3388,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0u"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2021,
+      "version": 2,
+      "versionNonce": 1784566834,
       "isDeleted": false,
       "id": "steering-121",
       "fillStyle": "solid",
@@ -3309,14 +3418,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0w"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2022,
+      "version": 2,
+      "versionNonce": 814071790,
       "isDeleted": false,
       "id": "steering-122",
       "fillStyle": "solid",
@@ -3338,14 +3448,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0x"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2023,
+      "version": 2,
+      "versionNonce": 1403583986,
       "isDeleted": false,
       "id": "steering-123",
       "fillStyle": "solid",
@@ -3367,14 +3478,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b0y"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2025,
+      "version": 2,
+      "versionNonce": 427323314,
       "isDeleted": false,
       "id": "steering-125",
       "fillStyle": "solid",
@@ -3396,7 +3508,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 32,
@@ -3407,12 +3519,14 @@
       "containerId": null,
       "originalText": "转向",
       "lineHeight": 1.15,
-      "baseline": 29
+      "baseline": 29,
+      "index": "b10",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2026,
+      "version": 2,
+      "versionNonce": 743251054,
       "isDeleted": false,
       "id": "steering-126",
       "fillStyle": "solid",
@@ -3434,7 +3548,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 19,
@@ -3445,12 +3559,14 @@
       "containerId": null,
       "originalText": "按下回中",
       "lineHeight": 1.15,
-      "baseline": 17
+      "baseline": 17,
+      "index": "b11",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2027,
+      "version": 2,
+      "versionNonce": 1609804146,
       "isDeleted": false,
       "id": "steering-127",
       "fillStyle": "solid",
@@ -3472,7 +3588,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 21,
@@ -3483,12 +3599,14 @@
       "containerId": null,
       "originalText": "EC11",
       "lineHeight": 1.15,
-      "baseline": 19
+      "baseline": 19,
+      "index": "b12",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2028,
+      "version": 2,
+      "versionNonce": 160128686,
       "isDeleted": false,
       "id": "steering-128",
       "fillStyle": "solid",
@@ -3510,7 +3628,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 18,
@@ -3521,12 +3639,14 @@
       "containerId": null,
       "originalText": "Ø42    ·    3D 打印旋钮帽",
       "lineHeight": 1.15,
-      "baseline": 16
+      "baseline": 16,
+      "index": "b13",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2029,
+      "version": 2,
+      "versionNonce": 778152754,
       "isDeleted": false,
       "id": "keysupport-129",
       "fillStyle": "solid",
@@ -3551,14 +3671,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b14"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2030,
+      "version": 2,
+      "versionNonce": 575101166,
       "isDeleted": false,
       "id": "keysupport-130",
       "fillStyle": "solid",
@@ -3580,7 +3701,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -3613,12 +3734,13 @@
           154,
           0
         ]
-      ]
+      ],
+      "index": "b15"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2031,
+      "version": 2,
+      "versionNonce": 187266290,
       "isDeleted": false,
       "id": "keysupport-131",
       "fillStyle": "solid",
@@ -3640,7 +3762,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 19,
@@ -3651,12 +3773,14 @@
       "containerId": null,
       "originalText": "键心距 22",
       "lineHeight": 1.15,
-      "baseline": 17
+      "baseline": 17,
+      "index": "b16",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2032,
+      "version": 2,
+      "versionNonce": 772410158,
       "isDeleted": false,
       "id": "brake-132",
       "fillStyle": "solid",
@@ -3681,14 +3805,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b17"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2033,
+      "version": 2,
+      "versionNonce": 399640242,
       "isDeleted": false,
       "id": "brake-133",
       "fillStyle": "solid",
@@ -3713,14 +3838,15 @@
         "value": 12.6
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b18"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2034,
+      "version": 2,
+      "versionNonce": 188511598,
       "isDeleted": false,
       "id": "brake-134",
       "fillStyle": "solid",
@@ -3745,14 +3871,15 @@
         "value": 9.799999999999999
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b19"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2035,
+      "version": 2,
+      "versionNonce": 755130482,
       "isDeleted": false,
       "id": "brake-135",
       "fillStyle": "solid",
@@ -3774,7 +3901,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 25,
@@ -3785,12 +3912,14 @@
       "containerId": null,
       "originalText": "制动",
       "lineHeight": 1.15,
-      "baseline": 23
+      "baseline": 23,
+      "index": "b1A",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2036,
+      "version": 2,
+      "versionNonce": 1663539118,
       "isDeleted": false,
       "id": "throttle-136",
       "fillStyle": "solid",
@@ -3815,14 +3944,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1B"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2037,
+      "version": 2,
+      "versionNonce": 1988198962,
       "isDeleted": false,
       "id": "throttle-137",
       "fillStyle": "solid",
@@ -3847,14 +3977,15 @@
         "value": 12.6
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1C"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2038,
+      "version": 2,
+      "versionNonce": 1307865582,
       "isDeleted": false,
       "id": "throttle-138",
       "fillStyle": "solid",
@@ -3879,14 +4010,15 @@
         "value": 9.799999999999999
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1D"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2039,
+      "version": 2,
+      "versionNonce": 255224818,
       "isDeleted": false,
       "id": "throttle-139",
       "fillStyle": "solid",
@@ -3908,7 +4040,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 25,
@@ -3919,12 +4051,14 @@
       "containerId": null,
       "originalText": "油门",
       "lineHeight": 1.15,
-      "baseline": 23
+      "baseline": 23,
+      "index": "b1E",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2040,
+      "version": 2,
+      "versionNonce": 1990984750,
       "isDeleted": false,
       "id": "pedallabel-140",
       "fillStyle": "solid",
@@ -3946,7 +4080,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -3957,12 +4091,14 @@
       "containerId": null,
       "originalText": "磁玉轴 PRO",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b1F",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2041,
+      "version": 2,
+      "versionNonce": 489168306,
       "isDeleted": false,
       "id": "pedallabel-141",
       "fillStyle": "solid",
@@ -3984,7 +4120,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 19,
@@ -3995,12 +4131,14 @@
       "containerId": null,
       "originalText": "双路模拟开度",
       "lineHeight": 1.15,
-      "baseline": 17
+      "baseline": 17,
+      "index": "b1G",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2042,
+      "version": 2,
+      "versionNonce": 1060589166,
       "isDeleted": false,
       "id": "fn1-142",
       "fillStyle": "solid",
@@ -4025,14 +4163,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1H"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2043,
+      "version": 2,
+      "versionNonce": 1836947314,
       "isDeleted": false,
       "id": "fn1-143",
       "fillStyle": "solid",
@@ -4057,14 +4196,15 @@
         "value": 10.5
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1I"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2044,
+      "version": 2,
+      "versionNonce": 1683968174,
       "isDeleted": false,
       "id": "fn1-144",
       "fillStyle": "solid",
@@ -4086,7 +4226,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -4097,12 +4237,14 @@
       "containerId": null,
       "originalText": "F1",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b1J",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2045,
+      "version": 2,
+      "versionNonce": 276683058,
       "isDeleted": false,
       "id": "fn2-145",
       "fillStyle": "solid",
@@ -4127,14 +4269,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1K"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2046,
+      "version": 2,
+      "versionNonce": 567085806,
       "isDeleted": false,
       "id": "fn2-146",
       "fillStyle": "solid",
@@ -4159,14 +4302,15 @@
         "value": 10.5
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1L"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2047,
+      "version": 2,
+      "versionNonce": 1972364018,
       "isDeleted": false,
       "id": "fn2-147",
       "fillStyle": "solid",
@@ -4188,7 +4332,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -4199,12 +4343,14 @@
       "containerId": null,
       "originalText": "F2",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b1M",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2048,
+      "version": 2,
+      "versionNonce": 1443462446,
       "isDeleted": false,
       "id": "fn3-148",
       "fillStyle": "solid",
@@ -4229,14 +4375,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1N"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2049,
+      "version": 2,
+      "versionNonce": 121287858,
       "isDeleted": false,
       "id": "fn3-149",
       "fillStyle": "solid",
@@ -4261,14 +4408,15 @@
         "value": 10.5
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1O"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2050,
+      "version": 2,
+      "versionNonce": 645769070,
       "isDeleted": false,
       "id": "fn3-150",
       "fillStyle": "solid",
@@ -4290,7 +4438,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -4301,12 +4449,14 @@
       "containerId": null,
       "originalText": "F3",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b1P",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2051,
+      "version": 2,
+      "versionNonce": 1193627250,
       "isDeleted": false,
       "id": "fn4-151",
       "fillStyle": "solid",
@@ -4331,14 +4481,15 @@
         "value": 14
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1Q"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2052,
+      "version": 2,
+      "versionNonce": 594708910,
       "isDeleted": false,
       "id": "fn4-152",
       "fillStyle": "solid",
@@ -4363,14 +4514,15 @@
         "value": 10.5
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1R"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2053,
+      "version": 2,
+      "versionNonce": 1779871794,
       "isDeleted": false,
       "id": "fn4-153",
       "fillStyle": "solid",
@@ -4392,7 +4544,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 23,
@@ -4403,12 +4555,14 @@
       "containerId": null,
       "originalText": "F4",
       "lineHeight": 1.15,
-      "baseline": 21
+      "baseline": 21,
+      "index": "b1S",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2054,
+      "version": 2,
+      "versionNonce": 1813062638,
       "isDeleted": false,
       "id": "fnlabel-154",
       "fillStyle": "solid",
@@ -4430,7 +4584,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 19,
@@ -4441,12 +4595,14 @@
       "containerId": null,
       "originalText": "四枚预留键    /    功能待定",
       "lineHeight": 1.15,
-      "baseline": 17
+      "baseline": 17,
+      "index": "b1T",
+      "autoResize": true
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2055,
+      "version": 2,
+      "versionNonce": 1945491954,
       "isDeleted": false,
       "id": "shifter-155",
       "fillStyle": "solid",
@@ -4471,14 +4627,15 @@
         "value": 21
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1U"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2056,
+      "version": 2,
+      "versionNonce": 1382184494,
       "isDeleted": false,
       "id": "shifter-156",
       "fillStyle": "solid",
@@ -4500,7 +4657,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4517,12 +4674,13 @@
           0,
           142.80000000000004
         ]
-      ]
+      ],
+      "index": "b1V"
     },
     {
       "type": "ellipse",
-      "version": 1,
-      "versionNonce": 2057,
+      "version": 2,
+      "versionNonce": 1405733810,
       "isDeleted": false,
       "id": "shifter-157",
       "fillStyle": "solid",
@@ -4544,14 +4702,15 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1W"
     },
     {
       "type": "rectangle",
-      "version": 1,
-      "versionNonce": 2058,
+      "version": 2,
+      "versionNonce": 2135916654,
       "isDeleted": false,
       "id": "shifter-158",
       "fillStyle": "solid",
@@ -4576,14 +4735,15 @@
         "value": 3
       },
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
-      "locked": false
+      "locked": false,
+      "index": "b1X"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2059,
+      "version": 2,
+      "versionNonce": 2142864754,
       "isDeleted": false,
       "id": "shifter-159",
       "fillStyle": "solid",
@@ -4605,7 +4765,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4626,12 +4786,13 @@
           19.60000000000008,
           0
         ]
-      ]
+      ],
+      "index": "b1Y"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2060,
+      "version": 2,
+      "versionNonce": 379667118,
       "isDeleted": false,
       "id": "shifter-160",
       "fillStyle": "solid",
@@ -4653,7 +4814,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4674,12 +4835,13 @@
           19.60000000000008,
           0
         ]
-      ]
+      ],
+      "index": "b1Z"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2061,
+      "version": 2,
+      "versionNonce": 286000946,
       "isDeleted": false,
       "id": "shifter-161",
       "fillStyle": "solid",
@@ -4701,7 +4863,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 18,
@@ -4712,12 +4874,14 @@
       "containerId": null,
       "originalText": "推 −",
       "lineHeight": 1.15,
-      "baseline": 16
+      "baseline": 16,
+      "index": "b1a",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2062,
+      "version": 2,
+      "versionNonce": 1526775022,
       "isDeleted": false,
       "id": "shifter-162",
       "fillStyle": "solid",
@@ -4739,7 +4903,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 18,
@@ -4750,12 +4914,14 @@
       "containerId": null,
       "originalText": "拉 +",
       "lineHeight": 1.15,
-      "baseline": 16
+      "baseline": 16,
+      "index": "b1b",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2063,
+      "version": 2,
+      "versionNonce": 1613254898,
       "isDeleted": false,
       "id": "shifter-163",
       "fillStyle": "solid",
@@ -4777,7 +4943,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -4788,12 +4954,14 @@
       "containerId": null,
       "originalText": "SW1\n序列挡杆",
       "lineHeight": 1.15,
-      "baseline": 41
+      "baseline": 41,
+      "index": "b1c",
+      "autoResize": true
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2064,
+      "version": 2,
+      "versionNonce": 1375137582,
       "isDeleted": false,
       "id": "dimensions-164",
       "fillStyle": "solid",
@@ -4815,7 +4983,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4832,12 +5000,13 @@
           -56,
           0
         ]
-      ]
+      ],
+      "index": "b1d"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2065,
+      "version": 2,
+      "versionNonce": 546661042,
       "isDeleted": false,
       "id": "dimensions-165",
       "fillStyle": "solid",
@@ -4859,7 +5028,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4876,12 +5045,13 @@
           -56,
           0
         ]
-      ]
+      ],
+      "index": "b1e"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2066,
+      "version": 2,
+      "versionNonce": 1743575406,
       "isDeleted": false,
       "id": "dimensions-166",
       "fillStyle": "solid",
@@ -4903,7 +5073,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4920,12 +5090,13 @@
           0,
           350
         ]
-      ]
+      ],
+      "index": "b1f"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2067,
+      "version": 2,
+      "versionNonce": 2096774258,
       "isDeleted": false,
       "id": "dimensions-167",
       "fillStyle": "solid",
@@ -4947,7 +5118,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -4964,12 +5135,13 @@
           0,
           350
         ]
-      ]
+      ],
+      "index": "b1g"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2068,
+      "version": 2,
+      "versionNonce": 338394030,
       "isDeleted": false,
       "id": "dimensions-168",
       "fillStyle": "solid",
@@ -4991,7 +5163,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5008,12 +5180,13 @@
           16.799999999999997,
           -16.8
         ]
-      ]
+      ],
+      "index": "b1h"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2069,
+      "version": 2,
+      "versionNonce": 857595442,
       "isDeleted": false,
       "id": "dimensions-169",
       "fillStyle": "solid",
@@ -5035,7 +5208,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5052,12 +5225,13 @@
           16.799999999999997,
           -16.80000000000004
         ]
-      ]
+      ],
+      "index": "b1i"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2070,
+      "version": 2,
+      "versionNonce": 2094781934,
       "isDeleted": false,
       "id": "dimensions-170",
       "fillStyle": "solid",
@@ -5079,7 +5253,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 24,
@@ -5090,12 +5264,14 @@
       "containerId": null,
       "originalText": "112",
       "lineHeight": 1.15,
-      "baseline": 22
+      "baseline": 22,
+      "index": "b1j",
+      "autoResize": true
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2071,
+      "version": 2,
+      "versionNonce": 803686386,
       "isDeleted": false,
       "id": "dimensions-171",
       "fillStyle": "solid",
@@ -5117,7 +5293,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5134,12 +5310,13 @@
           0,
           56
         ]
-      ]
+      ],
+      "index": "b1k"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2072,
+      "version": 2,
+      "versionNonce": 453437486,
       "isDeleted": false,
       "id": "dimensions-172",
       "fillStyle": "solid",
@@ -5161,7 +5338,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5178,12 +5355,13 @@
           18.2,
           -18.19999999999996
         ]
-      ]
+      ],
+      "index": "b1l"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2073,
+      "version": 2,
+      "versionNonce": 727546290,
       "isDeleted": false,
       "id": "dimensions-173",
       "fillStyle": "solid",
@@ -5205,7 +5383,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5222,12 +5400,13 @@
           0,
           56
         ]
-      ]
+      ],
+      "index": "b1m"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2074,
+      "version": 2,
+      "versionNonce": 1586868846,
       "isDeleted": false,
       "id": "dimensions-174",
       "fillStyle": "solid",
@@ -5249,7 +5428,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5266,12 +5445,13 @@
           18.20000000000016,
           -18.19999999999996
         ]
-      ]
+      ],
+      "index": "b1n"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2075,
+      "version": 2,
+      "versionNonce": 1151824754,
       "isDeleted": false,
       "id": "dimensions-175",
       "fillStyle": "solid",
@@ -5293,7 +5473,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5310,12 +5490,13 @@
           707,
           0
         ]
-      ]
+      ],
+      "index": "b1o"
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2076,
+      "version": 2,
+      "versionNonce": 1381053614,
       "isDeleted": false,
       "id": "dimensions-176",
       "fillStyle": "solid",
@@ -5337,7 +5518,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5354,12 +5535,13 @@
           707,
           0
         ]
-      ]
+      ],
+      "index": "b1p"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2077,
+      "version": 2,
+      "versionNonce": 504116530,
       "isDeleted": false,
       "id": "dimensions-177",
       "fillStyle": "solid",
@@ -5381,7 +5563,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 26,
@@ -5392,12 +5574,14 @@
       "containerId": null,
       "originalText": "220",
       "lineHeight": 1.15,
-      "baseline": 23
+      "baseline": 23,
+      "index": "b1q",
+      "autoResize": true
     },
     {
       "type": "line",
-      "version": 1,
-      "versionNonce": 2078,
+      "version": 2,
+      "versionNonce": 1071804142,
       "isDeleted": false,
       "id": "legend-178",
       "fillStyle": "solid",
@@ -5419,7 +5603,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "startBinding": null,
@@ -5436,12 +5620,13 @@
           1575,
           0
         ]
-      ]
+      ],
+      "index": "b1r"
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2079,
+      "version": 2,
+      "versionNonce": 2029174514,
       "isDeleted": false,
       "id": "legend-179",
       "fillStyle": "solid",
@@ -5463,7 +5648,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -5474,12 +5659,14 @@
       "containerId": null,
       "originalText": "前缘靠近操作者    ·    虚线表示背面器件或活动范围",
       "lineHeight": 1.15,
-      "baseline": 18
+      "baseline": 18,
+      "index": "b1s",
+      "autoResize": true
     },
     {
       "type": "text",
-      "version": 1,
-      "versionNonce": 2080,
+      "version": 2,
+      "versionNonce": 1406296366,
       "isDeleted": false,
       "id": "legend-180",
       "fillStyle": "solid",
@@ -5501,7 +5688,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -5512,7 +5699,9 @@
       "containerId": null,
       "originalText": "试摆用图    /    孔位和手感待实物确认",
       "lineHeight": 1.15,
-      "baseline": 18
+      "baseline": 18,
+      "index": "b1t",
+      "autoResize": true
     },
     {
       "id": "speaker-181",
@@ -6210,7 +6399,7 @@
     },
     {
       "type": "text",
-      "version": 1,
+      "version": 2,
       "versionNonce": 143039,
       "isDeleted": false,
       "id": "legend-plate",
@@ -6233,7 +6422,7 @@
       "frameId": null,
       "roundness": null,
       "boundElements": [],
-      "updated": 1797676800000,
+      "updated": 1797685235399,
       "link": null,
       "locked": false,
       "fontSize": 20,
@@ -6244,11 +6433,14 @@
       "containerId": null,
       "originalText": "SW1、SW2   /   主板直焊      ·      J2   /   屏板直插",
       "lineHeight": 1.15,
-      "baseline": 18
+      "baseline": 18,
+      "autoResize": true
     }
   ],
   "appState": {
-    "gridSize": null,
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
     "viewBackgroundColor": "#f4f7f7"
   },
   "files": {}
