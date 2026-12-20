@@ -78,6 +78,9 @@ def check_targets(data):
                 got = live.get((comp["id"], str(pin)))
                 if got != net:
                     errors.append(f"{ref}.{pin} 应为 {net} 实为 {got}")
+                physical = next((p for p in comp["pins"] if str(p["number"]) == str(pin)), {})
+                if bool(physical.get("noConnected")) != (net is None) or physical.get("netAmbiguous"):
+                    errors.append(f"{ref}.{pin} 网络歧义或未连接标记与目标不符")
     extra = sorted(set(comps) - {ref for t in targets.PAGES.values() for ref in t})
     if extra:
         errors.append("未纳入目标的器件: " + " ".join(extra))
@@ -93,16 +96,25 @@ def check_pinmap(data, expected):
         ref, pin, net = row["位号"], row["物理焊盘号"], row["建议网络名"].strip()
         if net in ("—", "-"):  # 计划未限定网络名 (如 U5 备用口带各自上拉)
             continue
+        if ref not in comps:
+            errors.append(f"缺少 {ref}")
+            continue
         got = live.get((comps[ref]["id"], pin))
+        # 启动脚只由模组内部定义。CSV 中的 STRAP_* 是功能名，不引出单端导线。
+        if ref == "U1" and net in {"STRAP_3", "STRAP_45", "STRAP_46"}:
+            pad = next((p for p in comps[ref]["pins"] if str(p["number"]) == pin), {})
+            if got is not None or not pad.get("noConnected") or pad.get("name") != "IO" + net[6:]:
+                errors.append(f"{ref}.{pin} {net} 必须明确标记为不外接")
+            continue
         if got != net:
-            errors.append(f"{ref}.{pin} 计划为 {want} 实为 {got}")
+            errors.append(f"{ref}.{pin} 计划为 {net} 实为 {got}")
     seen = {}
     for pin, net in targets.PAGES["03"]["U1"].items():
         if net and net not in RAILS:
             seen.setdefault(net, []).append(pin)
     for net, pins in sorted(seen.items()):
         if len(pins) > 1:
-            errors.append(f"主控网络 {net} 占用 {','.join(pins)}")
+            errors.append(f"主控网络 {net} 占用 {','.join(map(str, pins))}")
     return errors
 
 
