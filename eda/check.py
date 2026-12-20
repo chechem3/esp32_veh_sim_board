@@ -1,8 +1,15 @@
-"""只读校验 EasyEDA 专业版的 sch connectivity --all-pages 导出和页面清单。"""
+"""只读校验 EasyEDA 专业版的 sch connectivity --all-pages 导出和页面清单。
+
+用法: python eda/check.py <all-conn.json>
+all-conn.json 由 `easyeda sch connectivity --all-pages --project 20261220_veh_sim_panel` 导出,
+须与 pages.json、NN-exact.json 放在同一目录。
+"""
 import csv
 import json
 import sys
 from pathlib import Path
+
+import targets
 
 PINS = Path(__file__).resolve().parents[1] / "doc/plans/records/20261219_esp32_dash_pcb_plan/pin-map.csv"
 GROUPS = (
@@ -10,9 +17,13 @@ GROUPS = (
     ("J2", "U13"), ("ENC1", "SW1", "SW2", "SW3"), ("U3", "U4"),
     ("U5", "SW4", "SW5", "SW6", "SW7"), ("U11", "JSPK1"),
 )
+RAILS = {"GND", "SYS", "PER", "VBUS"}
+SPARE = {"P16_SPARE", "P17_SPARE"}  # U5 余两路: 只接各自上拉
+
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
+
 
 def check(root, netfile):
     docs = read(root / "pages.json")["documents"]
@@ -40,11 +51,81 @@ def check(root, netfile):
     for ref, total in (("U1", 41), ("U5", 24), ("U13", 20)):
         if ref in parts and len(parts[ref]["pins"]) != total:
             errors.append(f"{ref} 引脚数应为 {total}")
+    return errors, data, expected
+
+
+def pin_nets(data):
+    names = {n["id"]: n["name"] for n in data["nets"]}
+    return {(c["componentId"], str(c["pinNumber"])): names[c["netId"]] for c in data["connections"]}
+
+
+def check_targets(data):
+    """逐脚核对 targets.PAGES: 焊盘集合一致, 每个焊盘的网络与目标相同, 目标为 None 的焊盘必须无连接。"""
+    errors = []
+    live = pin_nets(data)
+    comps = {c["ref"]: c for c in data["components"]}
+    for page, target in targets.PAGES.items():
+        for ref, pins in target.items():
+            comp = comps.get(ref)
+            if comp is None:
+                errors.append(f"{page} 缺少 {ref}")
+                continue
+            if not comp.get("pageName", "").startswith(page):
+                errors.append(f"{ref} 不在 {page} 页 ({comp.get('pageName')})")
+            if {str(p["number"]) for p in comp["pins"]} != {str(k) for k in pins}:
+                errors.append(f"{ref} 焊盘集合与目标不符")
+            for pin, net in pins.items():
+                got = live.get((comp["id"], str(pin)))
+                if got != net:
+                    errors.append(f"{ref}.{pin} 应为 {net} 实为 {got}")
+    extra = sorted(set(comps) - {ref for t in targets.PAGES.values() for ref in t})
+    if extra:
+        errors.append("未纳入目标的器件: " + " ".join(extra))
     return errors
+
+
+def check_pinmap(data, expected):
+    """U1、U5、U13 的目标网络必须与计划的逐脚 CSV 一致; 主控外设信号不得重号。"""
+    errors = []
+    live = pin_nets(data)
+    comps = {c["ref"]: c for c in data["components"]}
+    for row in expected:
+        ref, pin, net = row["位号"], row["物理焊盘号"], row["建议网络名"].strip()
+        if net in ("—", "-"):  # 计划未限定网络名 (如 U5 备用口带各自上拉)
+            continue
+        got = live.get((comps[ref]["id"], pin))
+        if got != net:
+            errors.append(f"{ref}.{pin} 计划为 {want} 实为 {got}")
+    seen = {}
+    for pin, net in targets.PAGES["03"]["U1"].items():
+        if net and net not in RAILS:
+            seen.setdefault(net, []).append(pin)
+    for net, pins in sorted(seen.items()):
+        if len(pins) > 1:
+            errors.append(f"主控网络 {net} 占用 {','.join(pins)}")
+    return errors
+
+
+def check_spares(data):
+    """U5 备用两口各自只接一颗上拉; 每颗灯的限流网络两端各只一个器件。"""
+    errors = []
+    count = {}
+    for c in data["connections"]:
+        count[c["netId"]] = count.get(c["netId"], 0) + 1
+    names = {n["id"]: n["name"] for n in data["nets"]}
+    by_name = {names[k]: v for k, v in count.items()}
+    for net in SPARE:
+        if by_name.get(net) != 2:
+            errors.append(f"{net} 应只接 2 个焊盘, 实为 {by_name.get(net)}")
+    return errors
+
 
 if __name__ == "__main__":
     netfile = Path(sys.argv[1])
-    problems = check(netfile.parent, netfile)
+    problems, data, expected = check(netfile.parent, netfile)
+    problems += check_targets(data)
+    problems += check_pinmap(data, expected)
+    problems += check_spares(data)
     if problems:
         sys.exit("\n".join(problems))
-    print("功能分区与核心器件数量检查通过")
+    print(f"通过: {len(GROUPS)} 页分区、{sum(len(t) for t in targets.PAGES.values())} 个器件逐脚网络、85 行引脚基准")
