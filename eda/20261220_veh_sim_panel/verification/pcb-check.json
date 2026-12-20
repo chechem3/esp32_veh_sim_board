@@ -1,0 +1,3813 @@
+{
+  "passed": false,
+  "summary": {
+    "danglingEnds": 0,
+    "acuteAngles": 8,
+    "nonOrthogonal": 95,
+    "trackOverPad": 0,
+    "clearance": 0,
+    "silkscreenFlipped": 0,
+    "overlappingVias": 0,
+    "singleLayerVias": 44,
+    "widthMismatches": 59,
+    "duplicateSegments": 0,
+    "parallelCoupling": 48,
+    "antennaKeepout": 0,
+    "netlessPours": 0,
+    "viaCrossesPlane": 0,
+    "floatingIslands": 0,
+    "powerNotPoured": 1,
+    "netlessViaInPad": 0,
+    "widthUnderSpec": 2,
+    "silkOverPad": 0,
+    "silkOffBoard": 0,
+    "decapTooFar": 0,
+    "viaInPad": 19,
+    "copperNearEdge": 0,
+    "fiducialMissing": 1,
+    "zoneViolation": 0,
+    "internalOnEdge": 0,
+    "connectorPlugClearance": 0,
+    "connectorMatingBlocked": 0,
+    "connectorOpeningInward": 0,
+    "errors": 0,
+    "warnings": 217,
+    "infos": 60,
+    "total": 277
+  },
+  "trackCount": 701,
+  "viaCount": 178,
+  "padCount": 422,
+  "findings": [
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "BOOT_N",
+      "layer": 2,
+      "primitives": [
+        "f86b7511e2d5f999",
+        "e550921be1540675"
+      ],
+      "angleDeg": 56.31,
+      "message": "trace bends 56° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 836.6,
+        "y": 3661.43
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "CHIP_EN",
+      "layer": 1,
+      "primitives": [
+        "0c4a34842ee4d0a3",
+        "8fd1f2667047a976"
+      ],
+      "angleDeg": 44.99,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 767.72,
+        "y": 3446.85
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "4c9aa3b5d99c837b",
+        "a3d5cd0ecc718956"
+      ],
+      "angleDeg": 44.97,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 2992.13,
+        "y": 4086.61
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "IOX_INT_N",
+      "layer": 2,
+      "primitives": [
+        "d66395edaf0a11d6",
+        "3ea5e7583a28bacf"
+      ],
+      "angleDeg": 70.46,
+      "message": "trace bends 70° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 4171.26,
+        "y": 3642.6
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "STEER_A",
+      "layer": 2,
+      "primitives": [
+        "bb72b017f4febde8",
+        "5a190ebdf4872089"
+      ],
+      "angleDeg": 45,
+      "message": "trace bends 45° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 1527.56,
+        "y": 1362.2
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "STEER_A",
+      "layer": 2,
+      "primitives": [
+        "786df055dc78dee6",
+        "36fd54cc5923c932"
+      ],
+      "angleDeg": 85.43,
+      "message": "trace bends 85° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 795.28,
+        "y": 3968.5
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "SW",
+      "layer": 2,
+      "primitives": [
+        "3c966e3aaef412ac",
+        "c982d61b9696355d"
+      ],
+      "angleDeg": 76.94,
+      "message": "trace bends 77° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 3047.24,
+        "y": 3986.2
+      }
+    },
+    {
+      "type": "acute-angle",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 2,
+      "primitives": [
+        "cb4cafae512f7801",
+        "9277068fdd157353"
+      ],
+      "angleDeg": 77.9,
+      "message": "trace bends 78° (\u003c90°) — acid-trap acute angle [规范 §4.1 转角禁直角/锐角 — pcb-design-rules.md]",
+      "at": {
+        "x": 2276.35,
+        "y": 4007.85
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SYS",
+      "layer": 2,
+      "primitives": [
+        "5ed4525b6d7308bd"
+      ],
+      "angleDeg": 23.98,
+      "message": "trace runs at 24.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1718.5,
+        "y": 4342.52
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SYS",
+      "layer": 2,
+      "primitives": [
+        "ddd6dc22a23346ac"
+      ],
+      "angleDeg": 26.55,
+      "message": "trace runs at 26.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1675.2,
+        "y": 4313
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "CHIP_EN",
+      "layer": 2,
+      "primitives": [
+        "de3416481f428825"
+      ],
+      "angleDeg": 61.61,
+      "message": "trace runs at 61.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 728.36,
+        "y": 3425.22
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "BOOT_N",
+      "layer": 2,
+      "primitives": [
+        "f86b7511e2d5f999"
+      ],
+      "angleDeg": 146.31,
+      "message": "trace runs at 146.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 804.12,
+        "y": 3683.07
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "BOOT_N",
+      "layer": 2,
+      "primitives": [
+        "a026f9fa8ee92a59"
+      ],
+      "angleDeg": 151.28,
+      "message": "trace runs at 151.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 730.33,
+        "y": 3727.36
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "U0TXD",
+      "layer": 2,
+      "primitives": [
+        "86b147423835b275"
+      ],
+      "angleDeg": 115.81,
+      "message": "trace runs at 115.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 777.56,
+        "y": 4235.55
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "U0TXD",
+      "layer": 2,
+      "primitives": [
+        "d63051e1507ae80b"
+      ],
+      "angleDeg": 177.36,
+      "message": "trace runs at 177.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 639.76,
+        "y": 4261.8
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "U0RXD",
+      "layer": 2,
+      "primitives": [
+        "8037e97477671550"
+      ],
+      "angleDeg": 178.59,
+      "message": "trace runs at 178.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 674.2,
+        "y": 4169.2
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "USB_DM_J",
+      "layer": 2,
+      "primitives": [
+        "66f69d9082155159"
+      ],
+      "angleDeg": 65.23,
+      "message": "trace runs at 65.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2129.93,
+        "y": 4081.7
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "USB_DM_J",
+      "layer": 2,
+      "primitives": [
+        "c640e192cd825dfd"
+      ],
+      "angleDeg": 106.11,
+      "message": "trace runs at 106.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2126.01,
+        "y": 4044.29
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "CC1",
+      "layer": 1,
+      "primitives": [
+        "8fbed0563fb303af"
+      ],
+      "angleDeg": 165.97,
+      "message": "trace runs at 166.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1964.57,
+        "y": 4200.79
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 1,
+      "primitives": [
+        "189af6aea0e72c06"
+      ],
+      "angleDeg": 26.55,
+      "message": "trace runs at 26.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1937.01,
+        "y": 4356.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 2,
+      "primitives": [
+        "ecd0f11d405124fd"
+      ],
+      "angleDeg": 149.74,
+      "message": "trace runs at 149.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2271.65,
+        "y": 4032.48
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 2,
+      "primitives": [
+        "0087c73f8e0f8ad6"
+      ],
+      "angleDeg": 111.8,
+      "message": "trace runs at 111.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2501.97,
+        "y": 4001
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS_F",
+      "layer": 2,
+      "primitives": [
+        "de4052f32bdc719b"
+      ],
+      "angleDeg": 33.63,
+      "message": "trace runs at 33.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2813,
+        "y": 3980.33
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SW",
+      "layer": 2,
+      "primitives": [
+        "c982d61b9696355d"
+      ],
+      "angleDeg": 166.94,
+      "message": "trace runs at 166.9° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3068.37,
+        "y": 3981.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "FB",
+      "layer": 2,
+      "primitives": [
+        "c95edf18e6cc643a"
+      ],
+      "angleDeg": 70.97,
+      "message": "trace runs at 71.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2980.24,
+        "y": 3848.42
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SYS",
+      "layer": 2,
+      "primitives": [
+        "ae88286692daca0c"
+      ],
+      "angleDeg": 143.16,
+      "message": "trace runs at 143.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3106.3,
+        "y": 3830.7
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "PER",
+      "layer": 2,
+      "primitives": [
+        "5fbf0d273029d225"
+      ],
+      "angleDeg": 32.03,
+      "message": "trace runs at 32.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3433.06,
+        "y": 3702.76
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "ARROW_L_N",
+      "layer": 1,
+      "primitives": [
+        "a82caf6b586114ef"
+      ],
+      "angleDeg": 126.84,
+      "message": "trace runs at 126.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2689,
+        "y": 3929.14
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IOX_INT_N",
+      "layer": 2,
+      "primitives": [
+        "d66395edaf0a11d6"
+      ],
+      "angleDeg": 2.2,
+      "message": "trace runs at 2.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4159.53,
+        "y": 3642.15
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IOX_INT_N",
+      "layer": 2,
+      "primitives": [
+        "3ea5e7583a28bacf"
+      ],
+      "angleDeg": 111.73,
+      "message": "trace runs at 111.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4164.37,
+        "y": 3659.89
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IOX_INT_N",
+      "layer": 2,
+      "primitives": [
+        "bb30d78f11a93f20"
+      ],
+      "angleDeg": 155.24,
+      "message": "trace runs at 155.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4106.29,
+        "y": 3700.79
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "6cd48e501644df3f"
+      ],
+      "angleDeg": 101.69,
+      "message": "trace runs at 101.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4234.77,
+        "y": 3673.66
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "PER",
+      "layer": 2,
+      "primitives": [
+        "e73911ac5c866d29"
+      ],
+      "angleDeg": 139.2,
+      "message": "trace runs at 139.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1899.63,
+        "y": 2374.62
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "81817dcd5f071419"
+      ],
+      "angleDeg": 36.86,
+      "message": "trace runs at 36.9° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2454.75,
+        "y": 2939.01
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "ENC_A",
+      "layer": 2,
+      "primitives": [
+        "10240d547537e4cd"
+      ],
+      "angleDeg": 57.79,
+      "message": "trace runs at 57.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1101.57,
+        "y": 1243.09
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "ENC_B",
+      "layer": 2,
+      "primitives": [
+        "f738c265f1feb5a6"
+      ],
+      "angleDeg": 127.38,
+      "message": "trace runs at 127.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1305.91,
+        "y": 1178.14
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "STEER_ZERO_N",
+      "layer": 2,
+      "primitives": [
+        "a68aa14a1a54c2a0"
+      ],
+      "angleDeg": 48.97,
+      "message": "trace runs at 49.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1115.36,
+        "y": 1820.87
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "AMP_SD",
+      "layer": 2,
+      "primitives": [
+        "8514bb973ef4c678"
+      ],
+      "angleDeg": 62.73,
+      "message": "trace runs at 62.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6778.6,
+        "y": 4107.2
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "PER",
+      "layer": 2,
+      "primitives": [
+        "168fb5c0434146b2"
+      ],
+      "angleDeg": 63.45,
+      "message": "trace runs at 63.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6854.33,
+        "y": 4023.62
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "PER",
+      "layer": 2,
+      "primitives": [
+        "7a19666aca61e712"
+      ],
+      "angleDeg": 143.03,
+      "message": "trace runs at 143.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6854.33,
+        "y": 3978.33
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 2,
+      "primitives": [
+        "d6fb71a22bd8a390"
+      ],
+      "angleDeg": 17.76,
+      "message": "trace runs at 17.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6697.82,
+        "y": 3929.14
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SPK_P",
+      "layer": 1,
+      "primitives": [
+        "3704204c41bc7136"
+      ],
+      "angleDeg": 98.98,
+      "message": "trace runs at 99.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6548.7,
+        "y": 3745.05
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SPK_N",
+      "layer": 1,
+      "primitives": [
+        "02a02d8a622d8051"
+      ],
+      "angleDeg": 77.23,
+      "message": "trace runs at 77.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6455.2,
+        "y": 3745.05
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IGN_N",
+      "layer": 2,
+      "primitives": [
+        "392b1d4cce320fb6"
+      ],
+      "angleDeg": 55.03,
+      "message": "trace runs at 55.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 7755.85,
+        "y": 2854.35
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F1_N",
+      "layer": 2,
+      "primitives": [
+        "0807eceff03cbf1e"
+      ],
+      "angleDeg": 63.46,
+      "message": "trace runs at 63.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2854.25,
+        "y": 669.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F2_N",
+      "layer": 2,
+      "primitives": [
+        "2225b88dbd2dad24"
+      ],
+      "angleDeg": 63.48,
+      "message": "trace runs at 63.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3602.3,
+        "y": 669.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F3_N",
+      "layer": 2,
+      "primitives": [
+        "89c702497520791a"
+      ],
+      "angleDeg": 63.46,
+      "message": "trace runs at 63.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4350.35,
+        "y": 669.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F4_N",
+      "layer": 2,
+      "primitives": [
+        "6c7b213d222ca77f"
+      ],
+      "angleDeg": 63.46,
+      "message": "trace runs at 63.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 5098.35,
+        "y": 669.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SYS",
+      "layer": 1,
+      "primitives": [
+        "876022134c320b4b"
+      ],
+      "angleDeg": 119.73,
+      "message": "trace runs at 119.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1921.26,
+        "y": 4135.83
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 1,
+      "primitives": [
+        "47d62060aad3e696"
+      ],
+      "angleDeg": 56.29,
+      "message": "trace runs at 56.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1877.96,
+        "y": 4143.71
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "GND",
+      "layer": 1,
+      "primitives": [
+        "b1acf97ecc4d739e"
+      ],
+      "angleDeg": 7.8,
+      "message": "trace runs at 7.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1935.05,
+        "y": 4245.07
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "OUT2",
+      "layer": 1,
+      "primitives": [
+        "59327194c7fed118"
+      ],
+      "angleDeg": 79.78,
+      "message": "trace runs at 79.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1844.47,
+        "y": 4193.89
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "OUT2",
+      "layer": 1,
+      "primitives": [
+        "18f180ac241fa464"
+      ],
+      "angleDeg": 37.69,
+      "message": "trace runs at 37.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1820.87,
+        "y": 4166.34
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "OUT2",
+      "layer": 1,
+      "primitives": [
+        "a65db55abc4bc189"
+      ],
+      "angleDeg": 10.01,
+      "message": "trace runs at 10.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1765.76,
+        "y": 4143.71
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 2,
+      "primitives": [
+        "566343cf792f769c"
+      ],
+      "angleDeg": 93.67,
+      "message": "trace runs at 93.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2073.84,
+        "y": 4065.4
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "VBUS",
+      "layer": 2,
+      "primitives": [
+        "cb4cafae512f7801"
+      ],
+      "angleDeg": 32.81,
+      "message": "trace runs at 32.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2264.16,
+        "y": 3999.99
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SHIFT_DN_N",
+      "layer": 1,
+      "primitives": [
+        "e8e19be3cc604648"
+      ],
+      "angleDeg": 143.96,
+      "message": "trace runs at 144.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3685.04,
+        "y": 2383.84
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SHIFT_DN_N",
+      "layer": 2,
+      "primitives": [
+        "43f41829d83bac01"
+      ],
+      "angleDeg": 178.18,
+      "message": "trace runs at 178.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1554.14,
+        "y": 3914.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SHIFT_UP_N",
+      "layer": 1,
+      "primitives": [
+        "9a663e2ca6aecb3f"
+      ],
+      "angleDeg": 141.01,
+      "message": "trace runs at 141.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3732.29,
+        "y": 2147.65
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SHIFT_UP_N",
+      "layer": 2,
+      "primitives": [
+        "a17d3e734857f8fc"
+      ],
+      "angleDeg": 140.19,
+      "message": "trace runs at 140.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1590.55,
+        "y": 3948.82
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "SHIFT_UP_N",
+      "layer": 2,
+      "primitives": [
+        "ff03b6eba71e544d"
+      ],
+      "angleDeg": 4.56,
+      "message": "trace runs at 4.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1546.26,
+        "y": 3966.85
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "AMP_EN_MCU",
+      "layer": 1,
+      "primitives": [
+        "ef0c2771779aa112"
+      ],
+      "angleDeg": 175.78,
+      "message": "trace runs at 175.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2045.65,
+        "y": 2699.75
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "AMP_EN_MCU",
+      "layer": 2,
+      "primitives": [
+        "c5886ca368e4f0f8"
+      ],
+      "angleDeg": 177.23,
+      "message": "trace runs at 177.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 855.32,
+        "y": 3914.3
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "AMP_SD_MODE",
+      "layer": 2,
+      "primitives": [
+        "48d3fd809de2ede5"
+      ],
+      "angleDeg": 28.19,
+      "message": "trace runs at 28.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 5141.74,
+        "y": 3444.89
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "AMP_SD_MODE",
+      "layer": 2,
+      "primitives": [
+        "a3816500367bb015"
+      ],
+      "angleDeg": 91.28,
+      "message": "trace runs at 91.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2110.71,
+        "y": 2404.09
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "BRAKE_ADC",
+      "layer": 1,
+      "primitives": [
+        "66a072891b254b79"
+      ],
+      "angleDeg": 154.88,
+      "message": "trace runs at 154.9° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4566.93,
+        "y": 2442.38
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "primitives": [
+        "248ce2cd10d8786a"
+      ],
+      "angleDeg": 87.63,
+      "message": "trace runs at 87.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1355.22,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "primitives": [
+        "447ae1a11cb15618"
+      ],
+      "angleDeg": 170.46,
+      "message": "trace runs at 170.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2968.51,
+        "y": 3299.22
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "primitives": [
+        "2bf28363bfe55cbc"
+      ],
+      "angleDeg": 43.51,
+      "message": "trace runs at 43.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 3938.98,
+        "y": 3260.91
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "primitives": [
+        "4ba8e2b0c85e4ab3"
+      ],
+      "angleDeg": 177.71,
+      "message": "trace runs at 177.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1577.76,
+        "y": 3813.11
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_BCLK",
+      "layer": 2,
+      "primitives": [
+        "8af629fc39d23350"
+      ],
+      "angleDeg": 157.16,
+      "message": "trace runs at 157.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1790.36,
+        "y": 4103.67
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_BCLK",
+      "layer": 1,
+      "primitives": [
+        "cc960816d5e4580d"
+      ],
+      "angleDeg": 22.17,
+      "message": "trace runs at 22.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2287.4,
+        "y": 4003.94
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_BCLK",
+      "layer": 2,
+      "primitives": [
+        "6fe6fd7f76525237"
+      ],
+      "angleDeg": 174.07,
+      "message": "trace runs at 174.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6663.37,
+        "y": 4046.22
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_DOUT",
+      "layer": 2,
+      "primitives": [
+        "dba0713766e267b8"
+      ],
+      "angleDeg": 143.14,
+      "message": "trace runs at 143.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6669.29,
+        "y": 4082.68
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_DOUT",
+      "layer": 2,
+      "primitives": [
+        "63a5f577612806dd"
+      ],
+      "angleDeg": 12.48,
+      "message": "trace runs at 12.5° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6693.92,
+        "y": 4072.84
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_LRCLK",
+      "layer": 2,
+      "primitives": [
+        "076dd3a5ee82c409"
+      ],
+      "angleDeg": 155.56,
+      "message": "trace runs at 155.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1767.72,
+        "y": 4145.67
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "I2S_LRCLK",
+      "layer": 2,
+      "primitives": [
+        "5eb0f061a9255bdd"
+      ],
+      "angleDeg": 173.96,
+      "message": "trace runs at 174.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6663.37,
+        "y": 4006.83
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IGN_N",
+      "layer": 1,
+      "primitives": [
+        "c5f22b7f64ad7ba0"
+      ],
+      "angleDeg": 170.76,
+      "message": "trace runs at 170.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 6016.74,
+        "y": 3027.56
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "IGN_N",
+      "layer": 1,
+      "primitives": [
+        "078d978ac11af8bd"
+      ],
+      "angleDeg": 137.12,
+      "message": "trace runs at 137.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1669.29,
+        "y": 3728.35
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F1_N",
+      "layer": 2,
+      "primitives": [
+        "6e8bfe3ffd32a590"
+      ],
+      "angleDeg": 91.27,
+      "message": "trace runs at 91.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4471.97,
+        "y": 3383.41
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F2_N",
+      "layer": 2,
+      "primitives": [
+        "0afff576c89616d4"
+      ],
+      "angleDeg": 70.15,
+      "message": "trace runs at 70.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4050.12,
+        "y": 1872.05
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F2_N",
+      "layer": 2,
+      "primitives": [
+        "f7be2c63ef0d79fc"
+      ],
+      "angleDeg": 93.93,
+      "message": "trace runs at 93.9° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4447.37,
+        "y": 3383.41
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F3_N",
+      "layer": 2,
+      "primitives": [
+        "b6bb84676af79484"
+      ],
+      "angleDeg": 85.97,
+      "message": "trace runs at 86.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4418.82,
+        "y": 3383.41
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "KEY_F4_N",
+      "layer": 2,
+      "primitives": [
+        "5d658ae15a058381"
+      ],
+      "angleDeg": 91.28,
+      "message": "trace runs at 91.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4394.2,
+        "y": 3426.72
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_CS_MCU_N",
+      "layer": 2,
+      "primitives": [
+        "4d2c9961da624890"
+      ],
+      "angleDeg": 91.33,
+      "message": "trace runs at 91.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1306.6,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_CS_MCU_N",
+      "layer": 2,
+      "primitives": [
+        "b7d85dbf0cf0dc6a"
+      ],
+      "angleDeg": 96.27,
+      "message": "trace runs at 96.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2057.56,
+        "y": 2631.32
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_DC_MCU",
+      "layer": 2,
+      "primitives": [
+        "25c68af546e9bd96"
+      ],
+      "angleDeg": 91.85,
+      "message": "trace runs at 91.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1156.79,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_DC_MCU",
+      "layer": 2,
+      "primitives": [
+        "1b459d885bddbafc"
+      ],
+      "angleDeg": 93.85,
+      "message": "trace runs at 93.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2033,
+        "y": 2631.32
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_MOSI_MCU",
+      "layer": 2,
+      "primitives": [
+        "a35cc1fa3570b047"
+      ],
+      "angleDeg": 95,
+      "message": "trace runs at 95.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1257.97,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_MOSI_MCU",
+      "layer": 1,
+      "primitives": [
+        "c3b80b51ae9e55d9"
+      ],
+      "angleDeg": 138.26,
+      "message": "trace runs at 138.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1830.71,
+        "y": 3039.37
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_MOSI_MCU",
+      "layer": 1,
+      "primitives": [
+        "48184b5c156d1169"
+      ],
+      "angleDeg": 63.45,
+      "message": "trace runs at 63.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2114.18,
+        "y": 2653.55
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_MOSI_MCU",
+      "layer": 1,
+      "primitives": [
+        "2b589792faa3b382"
+      ],
+      "angleDeg": 26.55,
+      "message": "trace runs at 26.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2102.36,
+        "y": 2641.74
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_MOSI_MCU",
+      "layer": 2,
+      "primitives": [
+        "137fabf27b34c612"
+      ],
+      "angleDeg": 88.79,
+      "message": "trace runs at 88.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1983.78,
+        "y": 2631.32
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_RST_MCU_N",
+      "layer": 2,
+      "primitives": [
+        "06ae41e8d6ae619a"
+      ],
+      "angleDeg": 85,
+      "message": "trace runs at 85.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1104.23,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_RST_MCU_N",
+      "layer": 2,
+      "primitives": [
+        "e8014b73589bf8cb"
+      ],
+      "angleDeg": 88.6,
+      "message": "trace runs at 88.6° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 2008.39,
+        "y": 2588.01
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_SCK_MCU",
+      "layer": 2,
+      "primitives": [
+        "3bc0c68abf8b6704"
+      ],
+      "angleDeg": 88.15,
+      "message": "trace runs at 88.2° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1205.41,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "LCD_SCK_MCU",
+      "layer": 2,
+      "primitives": [
+        "94fa6a55e4f17988"
+      ],
+      "angleDeg": 86.25,
+      "message": "trace runs at 86.3° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1959.18,
+        "y": 2631.32
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "STEER_A",
+      "layer": 2,
+      "primitives": [
+        "36fd54cc5923c932"
+      ],
+      "angleDeg": 175.43,
+      "message": "trace runs at 175.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 815.95,
+        "y": 3966.85
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "STEER_B",
+      "layer": 2,
+      "primitives": [
+        "d05a8dd58b9ef401"
+      ],
+      "angleDeg": 63.42,
+      "message": "trace runs at 63.4° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 633.86,
+        "y": 3795.28
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "STEER_B",
+      "layer": 2,
+      "primitives": [
+        "022511643a0857aa"
+      ],
+      "angleDeg": 3.06,
+      "message": "trace runs at 3.1° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 815.95,
+        "y": 4064.1
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "THROTTLE_ADC",
+      "layer": 1,
+      "primitives": [
+        "58d6d149e31c6071"
+      ],
+      "angleDeg": 154.81,
+      "message": "trace runs at 154.8° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 4598.42,
+        "y": 2393.71
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "TURN_L_N",
+      "layer": 1,
+      "primitives": [
+        "10f695622125147a"
+      ],
+      "angleDeg": 43.02,
+      "message": "trace runs at 43.0° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1374.02,
+        "y": 4086.62
+      }
+    },
+    {
+      "type": "non-orthogonal",
+      "level": "WARN",
+      "net": "TURN_R_N",
+      "layer": 2,
+      "primitives": [
+        "392681a11eb064b9"
+      ],
+      "angleDeg": 88.69,
+      "message": "trace runs at 88.7° — not on the 0/45/90° grid (free-angle routing) [规范 §4.1 推荐45°折线或圆弧 — pcb-design-rules.md]",
+      "at": {
+        "x": 1055.61,
+        "y": 3643.43
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "ed1a4326459a981b"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1653.54,
+        "y": 4271.65
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "a1d388766039dcdd"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 919.29,
+        "y": 3417.3
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "a3a75dd5b14a9290"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 598.43,
+        "y": 3984.3
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "98600f22843df79f"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 836.61,
+        "y": 3474.29
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "fbf24e8efb25eeb8"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2942.91,
+        "y": 4090.55
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "9d5518462b423442"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3318.9,
+        "y": 4077.17
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "4c57975230bf2327"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3196.9,
+        "y": 3413.39
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "b5032f41696bf833"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3358.27,
+        "y": 3724.41
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "0fc6a5f24be3ea7f"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2598.43,
+        "y": 4206.8
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "ARROW_L_N",
+      "primitives": [
+        "8b1f21399ef1e29b"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2700.79,
+        "y": 3913.39
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "ARROW_R_N",
+      "primitives": [
+        "ba744b936a0feee7"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 5984.3,
+        "y": 3938.58
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "6ef7d23da569de12"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 4049.13,
+        "y": 3641.7
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "94995b6a8de679a4"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 4190,
+        "y": 3358.27
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "32b90c69bd378dc5"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3881.9,
+        "y": 3175.09
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "1ca87317668b23c4"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3956.7,
+        "y": 3175.09
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "6543ca8dbb3003b3"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 4031.5,
+        "y": 3175.09
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "19fecac3a147dced"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 4106.3,
+        "y": 3175.09
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "44ba4c31232f6626"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2460.63,
+        "y": 2144.88
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "AMP_SD_MODE",
+      "primitives": [
+        "0c6e7d52e44b0bd4"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2111.2,
+        "y": 2330.71
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "eb7f20a20ccce8e7"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1909.45,
+        "y": 2332.68
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "448193aa6914d766"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1783.47,
+        "y": 2609.1
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "bb9d193b41268fa3"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 956.7,
+        "y": 2816.79
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "4699a68446d0f532"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1326.8,
+        "y": 2816.79
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "b5fdda899c3b06b9"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6057.21,
+        "y": 484.3
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "7bf28f81ff5da0e7"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6057.21,
+        "y": 854.3
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "b5c361dcb9dd06e1"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1334.65,
+        "y": 1384
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "0d93a9b3d1e73e7f"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1378,
+        "y": 993.99
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "1629820a425be722"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1181.1,
+        "y": 1978.51
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "fd9d001655ccccb3"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6692.9,
+        "y": 4238.27
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "AMP_SD_MODE",
+      "primitives": [
+        "a57891ebc2f29ebd"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6870.1,
+        "y": 4238.37
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "28a7f9ca7ceb477c"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6846.46,
+        "y": 3995.95
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "14e7c55f52016e41"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 6890.03,
+        "y": 3842.5
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "9c405b81951421f2"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 7927.31,
+        "y": 2952.8
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "bc1df61f68c9fde6"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2962.7,
+        "y": 811.01
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "9669ba747932da3f"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3710.8,
+        "y": 811.01
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "445bd3837fb6dad9"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 4458.8,
+        "y": 811.01
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "8ac4c84d9b303e9f"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 5206.8,
+        "y": 811.01
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "44e4ea7b8e62f86d"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 1710.63,
+        "y": 4220.5
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "3d6ef831fdee7964"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2330.71,
+        "y": 4358.27
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "e4bb4088fb2e9f9b"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 2370.08,
+        "y": 4358.27
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "c10d42f426dea6bf"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3318.9,
+        "y": 4250
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "SYS",
+      "primitives": [
+        "6041e33279abe559"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 3366.14,
+        "y": 4250
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "120770c6adf1a7ee"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 7962.61,
+        "y": 1533.5
+      }
+    },
+    {
+      "type": "single-layer-via",
+      "level": "WARN",
+      "net": "PER",
+      "primitives": [
+        "8fb4f8914a4f4a30"
+      ],
+      "message": "signal via touches tracks on 1 layer(s) — no layer transition (pointless or dangling) [规范 §2 过孔设计 — pcb-design-rules.md]",
+      "at": {
+        "x": 7096.41,
+        "y": 1533.5
+      }
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "C101",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part C101: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "VBUS_F",
+      "designator": "C202",
+      "widths": [
+        20,
+        12
+      ],
+      "message": "2-pin part C202: entering track widths differ (20.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "C207",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part C207: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "CHIP_EN",
+      "designator": "C303",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part C303: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "C401",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part C401: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "STEER_A",
+      "designator": "C503",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part C503: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "STEER_B",
+      "designator": "C504",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part C504: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "GND",
+      "designator": "C505",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part C505: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "VBUS",
+      "designator": "D201",
+      "widths": [
+        20,
+        12
+      ],
+      "message": "2-pin part D201: entering track widths differ (20.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "LED1_A",
+      "designator": "D701",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D701: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "LED2_A",
+      "designator": "D702",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D702: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "LED3_A",
+      "designator": "D703",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D703: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "LED4_A",
+      "designator": "D704",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D704: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "RPM_LED_5_N",
+      "designator": "D705",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part D705: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "RPM_LED_6_N",
+      "designator": "D706",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part D706: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "RPM_LED_7_N",
+      "designator": "D707",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part D707: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "RPM_LED_8_N",
+      "designator": "D708",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part D708: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "ARR_L_A",
+      "designator": "D709",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D709: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "ARR_R_A",
+      "designator": "D710",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part D710: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "VBUS_DET",
+      "designator": "R101",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R101: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R104",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R104: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R201",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R201: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "FB",
+      "designator": "R202",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R202: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER_EN",
+      "designator": "R204",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R204: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R301",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R301: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R302",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R302: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "BL_G",
+      "designator": "R402",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R402: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "BUF_OE_N",
+      "designator": "R404",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R404: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "AMP_EN_MCU",
+      "designator": "R405",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R405: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R501",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R501: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R502",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R502: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R506",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R506: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R507",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R507: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R508",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R508: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R509",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R509: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R510",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R510: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "THROTTLE_ADC",
+      "designator": "R601",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R601: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "BRAKE_ADC",
+      "designator": "R602",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R602: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R701",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R701: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R702",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R702: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R703",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R703: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R704",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R704: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R705",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R705: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R706",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R706: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R707",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R707: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R708",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R708: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R709",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R709: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R710",
+      "widths": [
+        24,
+        12
+      ],
+      "message": "2-pin part R710: entering track widths differ (24.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R711",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R711: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R712",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R712: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R713",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R713: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R714",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R714: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R715",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R715: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R716",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R716: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R717",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R717: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R718",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R718: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "SYS",
+      "designator": "R719",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R719: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "PER",
+      "designator": "R801",
+      "widths": [
+        12,
+        8
+      ],
+      "message": "2-pin part R801: entering track widths differ (12.0 vs 8.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-mismatch",
+      "level": "INFO",
+      "net": "AMP_SD",
+      "designator": "R803",
+      "widths": [
+        8,
+        12
+      ],
+      "message": "2-pin part R803: entering track widths differ (8.0 vs 12.0 mil) [规范 §1.2 推荐线宽 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "STEER_A",
+        "SYS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "5fff1c643ab0e747",
+        "46d279654682a446"
+      ],
+      "message": "parallel traces 33.4 mil apart over 43 mil (\u003c 36.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "CC1",
+        "USB_DM_J"
+      ],
+      "layer": 2,
+      "primitives": [
+        "ef227a89433324c3",
+        "bda7e23e20fb87d4"
+      ],
+      "message": "parallel traces 19.7 mil apart over 46 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "CC1",
+        "CC2"
+      ],
+      "layer": 1,
+      "primitives": [
+        "8fbed0563fb303af",
+        "d0cc03c8c3f55082"
+      ],
+      "message": "parallel traces 15.8 mil apart over 23 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "CC1",
+        "CC2"
+      ],
+      "layer": 1,
+      "primitives": [
+        "5027ab628144d54c",
+        "d0cc03c8c3f55082"
+      ],
+      "message": "parallel traces 15.8 mil apart over 30 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_1_N",
+        "RPM_LED_2_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "32e792245579a5dd",
+        "2f9b054896035c65"
+      ],
+      "message": "parallel traces 15.8 mil apart over 822 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_2_N",
+        "RPM_LED_3_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "2f9b054896035c65",
+        "5be74f091bf9a30c"
+      ],
+      "message": "parallel traces 15.8 mil apart over 493 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_3_N",
+        "RPM_LED_4_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "5be74f091bf9a30c",
+        "f7912400c103a36f"
+      ],
+      "message": "parallel traces 15.7 mil apart over 164 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_5_N",
+        "RPM_LED_6_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "3ea81ac40ec8f368",
+        "98b100006b4863d0"
+      ],
+      "message": "parallel traces 15.7 mil apart over 113 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_6_N",
+        "RPM_LED_7_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "98b100006b4863d0",
+        "f3049a49e5bede94"
+      ],
+      "message": "parallel traces 15.8 mil apart over 442 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "RPM_LED_7_N",
+        "RPM_LED_8_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "f3049a49e5bede94",
+        "717ce226218670f1"
+      ],
+      "message": "parallel traces 15.8 mil apart over 771 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2C_SCL",
+        "I2C_SDA"
+      ],
+      "layer": 2,
+      "primitives": [
+        "898904cb95dba5b1",
+        "72720f84ac8fdd40"
+      ],
+      "message": "parallel traces 14.2 mil apart over 259 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2C_SCL",
+        "P17_SPARE"
+      ],
+      "layer": 2,
+      "primitives": [
+        "72720f84ac8fdd40",
+        "b0e96824bee49a7e"
+      ],
+      "message": "parallel traces 14.2 mil apart over 210 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2C_SCL",
+        "SYS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "bd2a7f906e8165a7",
+        "e8bd0a28e04d6830"
+      ],
+      "message": "parallel traces 35.4 mil apart over 43 mil (\u003c 36.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "P16_SPARE",
+        "P17_SPARE"
+      ],
+      "layer": 2,
+      "primitives": [
+        "b0e96824bee49a7e",
+        "3fa380a8d9c5242e"
+      ],
+      "message": "parallel traces 14.2 mil apart over 186 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_CS_N",
+        "LCD_DC"
+      ],
+      "layer": 2,
+      "primitives": [
+        "aa1d216736e37661",
+        "a0d974a4384a00cc"
+      ],
+      "message": "parallel traces 14.2 mil apart over 355 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_CS_N",
+        "LCD_DC"
+      ],
+      "layer": 2,
+      "primitives": [
+        "270a24769195bb9f",
+        "a1a0296f40f18267"
+      ],
+      "message": "parallel traces 14.2 mil apart over 238 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_DC",
+        "LCD_RST_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "a0d974a4384a00cc",
+        "a1e5794728df91a7"
+      ],
+      "message": "parallel traces 14.2 mil apart over 395 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_DC",
+        "LCD_RST_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "a1a0296f40f18267",
+        "af899a0070ff5486"
+      ],
+      "message": "parallel traces 14.2 mil apart over 152 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_MOSI",
+        "LCD_RST_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "a1e5794728df91a7",
+        "713dd9f7766978c4"
+      ],
+      "message": "parallel traces 14.2 mil apart over 435 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_MOSI",
+        "LCD_RST_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "af899a0070ff5486",
+        "815bf7b77a2bd49b"
+      ],
+      "message": "parallel traces 14.2 mil apart over 66 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "SPK_N",
+        "SPK_P"
+      ],
+      "layer": 2,
+      "primitives": [
+        "682b6d375622ae61",
+        "ceda196448d53350"
+      ],
+      "message": "parallel traces 19.7 mil apart over 28 mil (\u003c 36.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "OUT1_N",
+        "SYS"
+      ],
+      "layer": 1,
+      "primitives": [
+        "a912c670f6f0cc4c",
+        "864b51f03796c0c7"
+      ],
+      "message": "parallel traces 31.5 mil apart over 43 mil (\u003c 36.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_LRCLK",
+        "SYS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "af76951b9a4c43ef",
+        "7cad8d0b5f6532fc"
+      ],
+      "message": "parallel traces 27.6 mil apart over 39 mil (\u003c 36.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_LRCLK",
+        "SYS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "aaa105c684940570",
+        "7cad8d0b5f6532fc"
+      ],
+      "message": "parallel traces 27.6 mil apart over 890 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_LRCLK",
+        "SYS"
+      ],
+      "layer": 2,
+      "primitives": [
+        "ed231b32f48acbe4",
+        "4771ce60761c3537"
+      ],
+      "message": "parallel traces 30.6 mil apart over 84 mil (\u003c 60.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "46085727cf98638c",
+        "8d1c40c82e9b778d"
+      ],
+      "message": "parallel traces 68.8 mil apart over 295 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "e0c949ed1b3fa80e",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "4ca11e7037aef4ad",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "b19f1f41a014f030",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "5a11160a6b81efe9",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "ea86828e58044971",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "9a0e2d6c5ff30545",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 413 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "eea68b3195a6b664",
+        "400e489ebb620463"
+      ],
+      "message": "parallel traces 29.4 mil apart over 354 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "1a9baee283052b11",
+        "8d1c40c82e9b778d"
+      ],
+      "message": "parallel traces 68.8 mil apart over 413 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "PER"
+      ],
+      "layer": 1,
+      "primitives": [
+        "db58d045c48d703c",
+        "8d1c40c82e9b778d"
+      ],
+      "message": "parallel traces 68.8 mil apart over 55 mil (\u003c 72.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "SHIFT_DN_N",
+        "THROTTLE_ADC"
+      ],
+      "layer": 1,
+      "primitives": [
+        "e8e19be3cc604648",
+        "1c1f5dcf93d2e4cd"
+      ],
+      "message": "parallel traces 15.2 mil apart over 690 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "BRAKE_ADC",
+        "THROTTLE_ADC"
+      ],
+      "layer": 1,
+      "primitives": [
+        "4d6ab7d5e15ce500",
+        "a01cf36132577da4"
+      ],
+      "message": "parallel traces 23.6 mil apart over 110 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2C_SCL",
+        "I2C_SDA"
+      ],
+      "layer": 2,
+      "primitives": [
+        "447ae1a11cb15618",
+        "0213d4962a0ce3bd"
+      ],
+      "message": "parallel traces 23.2 mil apart over 685 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "I2S_BCLK",
+        "I2S_DOUT"
+      ],
+      "layer": 1,
+      "primitives": [
+        "dd2b3fec913a557d",
+        "0abb3bf161e5ff8b"
+      ],
+      "message": "parallel traces 23.6 mil apart over 31 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "KEY_F1_N",
+        "KEY_F2_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "fd189a1627d043b5",
+        "dac75284fee18345"
+      ],
+      "message": "parallel traces 23.6 mil apart over 87 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "KEY_F1_N",
+        "KEY_F4_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "fd189a1627d043b5",
+        "9e64a07e77034fc5"
+      ],
+      "message": "parallel traces 23.6 mil apart over 87 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "KEY_F1_N",
+        "KEY_F2_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "6e8bfe3ffd32a590",
+        "f7be2c63ef0d79fc"
+      ],
+      "message": "parallel traces 23.6 mil apart over 42 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "KEY_F1_N",
+        "KEY_F4_N"
+      ],
+      "layer": 2,
+      "primitives": [
+        "6e8bfe3ffd32a590",
+        "9e64a07e77034fc5"
+      ],
+      "message": "parallel traces 23.6 mil apart over 42 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_CS_MCU_N",
+        "LCD_DC_MCU"
+      ],
+      "layer": 2,
+      "primitives": [
+        "3f712bca66ccd2bf",
+        "e4990eb72d18c29b"
+      ],
+      "message": "parallel traces 23.6 mil apart over 94 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_CS_MCU_N",
+        "LCD_DC_MCU"
+      ],
+      "layer": 2,
+      "primitives": [
+        "b7d85dbf0cf0dc6a",
+        "1b459d885bddbafc"
+      ],
+      "message": "parallel traces 23.6 mil apart over 42 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_MOSI_MCU",
+        "LCD_SCK_MCU"
+      ],
+      "layer": 1,
+      "primitives": [
+        "ec8356c3c5ed177e",
+        "ab860dfe5d906a81"
+      ],
+      "message": "parallel traces 23.6 mil apart over 63 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "LCD_MOSI_MCU",
+        "LCD_SCK_MCU"
+      ],
+      "layer": 2,
+      "primitives": [
+        "137fabf27b34c612",
+        "94fa6a55e4f17988"
+      ],
+      "message": "parallel traces 23.6 mil apart over 44 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "STEER_A",
+        "STEER_B"
+      ],
+      "layer": 2,
+      "primitives": [
+        "ade1c20b3200ce06",
+        "3ebc4134cc0e67c5"
+      ],
+      "message": "parallel traces 23.6 mil apart over 55 mil (\u003c 24.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U6",
+      "primitives": [
+        "5f42bbb880c405c7"
+      ],
+      "message": "via sits ON pad U6.17 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 2952.8,
+        "y": 3976.4
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "TURN_L_N",
+      "designator": "SW2",
+      "primitives": [
+        "50431470df5b5a8c"
+      ],
+      "message": "via sits ON pad SW2.1 (net TURN_L_N) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 956.7,
+        "y": 2992.13
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "TURN_R_N",
+      "designator": "SW2",
+      "primitives": [
+        "7e931fb96aec7b83"
+      ],
+      "message": "via sits ON pad SW2.3 (net TURN_R_N) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1326.8,
+        "y": 2992.13
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "SHIFT_UP_N",
+      "designator": "SW1",
+      "primitives": [
+        "7e6faf8b9608f83c"
+      ],
+      "message": "via sits ON pad SW1.1 (net SHIFT_UP_N) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 5866.14,
+        "y": 484.3
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "SHIFT_DN_N",
+      "designator": "SW1",
+      "primitives": [
+        "e21daef82b05594e"
+      ],
+      "message": "via sits ON pad SW1.3 (net SHIFT_DN_N) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 5866.14,
+        "y": 854.3
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "PER",
+      "designator": "C803",
+      "primitives": [
+        "14e7c55f52016e41"
+      ],
+      "message": "via sits ON pad C803.2 (net PER) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 6890.03,
+        "y": 3842.5
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "C802",
+      "primitives": [
+        "e94ecb9e08e18391"
+      ],
+      "message": "via sits ON pad C802.1 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 7023.67,
+        "y": 3972.4
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "C803",
+      "primitives": [
+        "3cd3ab5cc3c90164"
+      ],
+      "message": "via sits ON pad C803.1 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 7094.17,
+        "y": 3842.5
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U11",
+      "primitives": [
+        "7e8b65afe5bc2a60"
+      ],
+      "message": "via sits ON pad U11.17 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 6732.3,
+        "y": 4015.8
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "C101",
+      "primitives": [
+        "372e7420153b6e05"
+      ],
+      "message": "via sits ON pad C101.1 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1846.46,
+        "y": 4291.3
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "c8c6cf912ad41cb9"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1185.04,
+        "y": 4116.14
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "41dbd1039e8dc4a6"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1185.04,
+        "y": 4061.02
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "bde3e9173275b099"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1185.04,
+        "y": 4005.91
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "008ee99e8ecfaa9e"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1240.16,
+        "y": 4116.14
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "6e713d3e1bebd7a5"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1240.16,
+        "y": 4061.02
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "20513edd7eea3877"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1240.16,
+        "y": 4005.91
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "475e5e36e670e3fc"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1295.28,
+        "y": 4116.14
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "9f44af5b370fe1a6"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1295.28,
+        "y": 4061.02
+      }
+    },
+    {
+      "type": "via-in-pad",
+      "level": "WARN",
+      "net": "GND",
+      "designator": "U1",
+      "primitives": [
+        "c30185e1ffe88da0"
+      ],
+      "message": "via sits ON pad U1.41 (net GND) — solder wicks down the barrel; offset the via and enter with a short stub (dog-bone) [规范 §2.3 禁止过孔打在焊盘上 — pcb-design-rules.md]",
+      "at": {
+        "x": 1295.28,
+        "y": 4005.91
+      }
+    },
+    {
+      "type": "fiducial-missing",
+      "level": "INFO",
+      "message": "board has 68 top-layer pads (SMT-scale) but only 0 fiducial(s) (FID*/MARK*) — SMT wants ≥3 non-collinear 1mm marks (JLC panel rails add their own; local marks needed for fine-pitch) [规范 §9 Mark点设计 — pcb-design-rules.md]"
+    },
+    {
+      "type": "power-not-poured",
+      "level": "WARN",
+      "net": "VBUS",
+      "message": "power net VBUS (7 pads) has no copper pour/plane — power should be poured, not carried by thin tracks: `pcb pour-fit --net VBUS` (2-layer) or `pcb power-planes` (4-layer) [规范 §5.2 铺铜策略 — pcb-design-rules.md]"
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "GND",
+      "primitives": [
+        "a7777d6782dc429b"
+      ],
+      "widths": [
+        8,
+        19.69
+      ],
+      "message": "power net GND: 16 track(s) below the gnd spec width 19.7 mil (thinnest 8 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 2982.29,
+        "y": 4056.09
+      }
+    },
+    {
+      "type": "width-under-spec",
+      "level": "WARN",
+      "net": "VBUS",
+      "primitives": [
+        "323d684d350b9adf"
+      ],
+      "widths": [
+        12,
+        19.69
+      ],
+      "message": "power net VBUS: 7 track(s) below the high-current spec width 19.7 mil (thinnest 12 mil) — widen for current capacity (route-short sizes by role; pour it instead, or --width-power to override) [规范 §1.2 推荐线宽 — pcb-design-rules.md]",
+      "at": {
+        "x": 2150.59,
+        "y": 4349.41
+      }
+    }
+  ],
+  "incomplete": false,
+  "coverage": {
+    "complete": true,
+    "componentsInventoryKnown": true,
+    "padsInventoryKnown": true,
+    "componentCount": 126,
+    "totalPads": 422,
+    "knownGeometryPads": 422,
+    "unsupportedGeometryPads": 0,
+    "exactClearancePads": 0,
+    "unknownGeometryPads": 0,
+    "legacyGeometryPads": 0
+  }
+}
