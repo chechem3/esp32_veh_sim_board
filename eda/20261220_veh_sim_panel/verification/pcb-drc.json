@@ -1,0 +1,20 @@
+{
+  "context": {
+    "projectUuid": "29cb38f8dec644bdb7c3f00ebef68d05",
+    "projectName": "20261220_veh_sim_panel",
+    "documentUuid": "44da318b2d55715a",
+    "documentType": "pcb",
+    "tabId": "44da318b2d55715a@29cb38f8dec644bdb7c3f00ebef68d05"
+  },
+  "windowId": "8f356276-46df-4a64-9b97-5abc2ba317fe",
+  "createdAt": "2026-12-20T12:01:58.8125763Z",
+  "passed": true,
+  "total": 0,
+  "counts": {},
+  "netCounts": {},
+  "violations": [],
+  "nativeResult": {
+    "passed": true,
+    "violations": []
+  }
+}

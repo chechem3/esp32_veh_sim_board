@@ -1,0 +1,6 @@
+*.epro2 binary
+*.pdf binary
+*.png binary
+*.svg -text
+*.csv -text
+*.json -text

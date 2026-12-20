@@ -1,0 +1,420 @@
+{
+  "id": "req_2935",
+  "type": "response",
+  "version": "v1",
+  "windowId": "8f356276-46df-4a64-9b97-5abc2ba317fe",
+  "createdAt": "2026-12-20T12:02:29.1727633Z",
+  "ok": true,
+  "result": {
+    "differentialPairs": [
+      {
+        "name": "USB",
+        "negativeLength": 635.275507,
+        "negativeNet": "USB_DM",
+        "positiveLength": 635.31956,
+        "positiveNet": "USB_DP",
+        "skew": 0.044
+      },
+      {
+        "name": "USB_J",
+        "negativeLength": 192.377017,
+        "negativeNet": "USB_DM_J",
+        "positiveLength": 192.446032,
+        "positiveNet": "USB_DP_J",
+        "skew": 0.069
+      },
+      {
+        "name": "USB_MCU",
+        "negativeLength": 106.200047,
+        "negativeNet": "USB_DM_MCU",
+        "positiveLength": 106.220057,
+        "positiveNet": "USB_DP_MCU",
+        "skew": 0.02
+      }
+    ],
+    "equalLengthNetGroups": [],
+    "netClasses": [],
+    "netCount": 90,
+    "nets": [
+      {
+        "length": 2939.788802,
+        "net": "GND"
+      },
+      {
+        "length": 4528.532778,
+        "net": "PER"
+      },
+      {
+        "length": 3839.094479,
+        "net": "SYS"
+      },
+      {
+        "length": 1641.150834,
+        "net": "CHIP_EN"
+      },
+      {
+        "length": 310.597123,
+        "net": "BOOT_N"
+      },
+      {
+        "length": 350.591674,
+        "net": "U0TXD"
+      },
+      {
+        "length": 324.898507,
+        "net": "U0RXD"
+      },
+      {
+        "length": 192.377017,
+        "net": "USB_DM_J"
+      },
+      {
+        "length": 192.446032,
+        "net": "USB_DP_J"
+      },
+      {
+        "length": 1552.46059,
+        "net": "VBUS"
+      },
+      {
+        "length": 106.200047,
+        "net": "USB_DM_MCU"
+      },
+      {
+        "length": 283.558559,
+        "net": "CC1"
+      },
+      {
+        "length": 441.02188,
+        "net": "CC2"
+      },
+      {
+        "length": 592.92261,
+        "net": "VBUS_F"
+      },
+      {
+        "length": 189.00142,
+        "net": "SW"
+      },
+      {
+        "length": 138.183808,
+        "net": "FB"
+      },
+      {
+        "length": 453.359215,
+        "net": "PER_EN"
+      },
+      {
+        "length": 79.9,
+        "net": "LED1_A"
+      },
+      {
+        "length": 1521.150006,
+        "net": "RPM_LED_1_N"
+      },
+      {
+        "length": 79.9,
+        "net": "LED2_A"
+      },
+      {
+        "length": 1192.420001,
+        "net": "RPM_LED_2_N"
+      },
+      {
+        "length": 79.9,
+        "net": "LED3_A"
+      },
+      {
+        "length": 863.7,
+        "net": "RPM_LED_3_N"
+      },
+      {
+        "length": 79.9,
+        "net": "LED4_A"
+      },
+      {
+        "length": 535,
+        "net": "RPM_LED_4_N"
+      },
+      {
+        "length": 78.6,
+        "net": "LED5_A"
+      },
+      {
+        "length": 482.4,
+        "net": "RPM_LED_5_N"
+      },
+      {
+        "length": 78.6,
+        "net": "LED6_A"
+      },
+      {
+        "length": 811.1,
+        "net": "RPM_LED_6_N"
+      },
+      {
+        "length": 78.6,
+        "net": "LED7_A"
+      },
+      {
+        "length": 1139.8,
+        "net": "RPM_LED_7_N"
+      },
+      {
+        "length": 78.6,
+        "net": "LED8_A"
+      },
+      {
+        "length": 1468.6,
+        "net": "RPM_LED_8_N"
+      },
+      {
+        "length": 79.9,
+        "net": "ARR_L_A"
+      },
+      {
+        "length": 2391.763594,
+        "net": "ARROW_L_N"
+      },
+      {
+        "length": 79.9,
+        "net": "ARR_R_A"
+      },
+      {
+        "length": 2301.419725,
+        "net": "ARROW_R_N"
+      },
+      {
+        "length": 192.181488,
+        "net": "IOX_INT_N"
+      },
+      {
+        "length": 3014.302617,
+        "net": "I2C_SDA"
+      },
+      {
+        "length": 3251.956267,
+        "net": "I2C_SCL"
+      },
+      {
+        "length": 387.7,
+        "net": "P17_SPARE"
+      },
+      {
+        "length": 338.5,
+        "net": "P16_SPARE"
+      },
+      {
+        "length": 874.56,
+        "net": "LCD_CS_N"
+      },
+      {
+        "length": 828.52,
+        "net": "LCD_DC"
+      },
+      {
+        "length": 782.36,
+        "net": "LCD_RST_N"
+      },
+      {
+        "length": 736.3,
+        "net": "LCD_MOSI"
+      },
+      {
+        "length": 750.1,
+        "net": "LCD_SCK"
+      },
+      {
+        "length": 5459.307749,
+        "net": "AMP_SD_MODE"
+      },
+      {
+        "length": 620.966797,
+        "net": "BUF_OE_N"
+      },
+      {
+        "length": 1879.013916,
+        "net": "AMP_EN_MCU"
+      },
+      {
+        "length": 143.7,
+        "net": "BL_G"
+      },
+      {
+        "length": 62.8,
+        "net": "BLK_OD"
+      },
+      {
+        "length": 157.541089,
+        "net": "BLK"
+      },
+      {
+        "length": 1586.147456,
+        "net": "TURN_L_N"
+      },
+      {
+        "length": 834.229208,
+        "net": "TURN_R_N"
+      },
+      {
+        "length": 5702.19962,
+        "net": "SHIFT_UP_N"
+      },
+      {
+        "length": 5424.103593,
+        "net": "SHIFT_DN_N"
+      },
+      {
+        "length": 470.41538,
+        "net": "ENC_A"
+      },
+      {
+        "length": 266.613261,
+        "net": "ENC_B"
+      },
+      {
+        "length": 3687.577724,
+        "net": "STEER_B"
+      },
+      {
+        "length": 3435.548573,
+        "net": "STEER_A"
+      },
+      {
+        "length": 2973.890513,
+        "net": "STEER_ZERO_N"
+      },
+      {
+        "length": 77.081253,
+        "net": "AMP_GAIN"
+      },
+      {
+        "length": 147.701303,
+        "net": "AMP_SD"
+      },
+      {
+        "length": 782.360798,
+        "net": "SPK_P"
+      },
+      {
+        "length": 834.273555,
+        "net": "SPK_N"
+      },
+      {
+        "length": 66.8,
+        "net": "THROTTLE_RAW"
+      },
+      {
+        "length": 8032.474957,
+        "net": "THROTTLE_ADC"
+      },
+      {
+        "length": 66.800075,
+        "net": "BRAKE_RAW"
+      },
+      {
+        "length": 7091.827406,
+        "net": "BRAKE_ADC"
+      },
+      {
+        "length": 6700.886085,
+        "net": "IGN_N"
+      },
+      {
+        "length": 3506.806592,
+        "net": "KEY_F1_N"
+      },
+      {
+        "length": 3002.999583,
+        "net": "KEY_F2_N"
+      },
+      {
+        "length": 2870.878952,
+        "net": "KEY_F3_N"
+      },
+      {
+        "length": 3324.031689,
+        "net": "KEY_F4_N"
+      },
+      {
+        "length": 47.1,
+        "net": "VBUS_DET"
+      },
+      {
+        "length": 1898.500347,
+        "net": "OUT1_N"
+      },
+      {
+        "length": 158.392643,
+        "net": "OUT2"
+      },
+      {
+        "length": 106.220057,
+        "net": "USB_DP_MCU"
+      },
+      {
+        "length": 635.31956,
+        "net": "USB_DP"
+      },
+      {
+        "length": 635.275507,
+        "net": "USB_DM"
+      },
+      {
+        "length": 1432.104357,
+        "net": "BL_CTRL"
+      },
+      {
+        "length": 5411.959984,
+        "net": "I2S_BCLK"
+      },
+      {
+        "length": 5526.769754,
+        "net": "I2S_DOUT"
+      },
+      {
+        "length": 5535.723185,
+        "net": "I2S_LRCLK"
+      },
+      {
+        "length": 1365.832709,
+        "net": "LCD_CS_MCU_N"
+      },
+      {
+        "length": 1417.863656,
+        "net": "LCD_DC_MCU"
+      },
+      {
+        "length": 1585.783422,
+        "net": "LCD_MOSI_MCU"
+      },
+      {
+        "length": 1742.733245,
+        "net": "LCD_RST_MCU_N"
+      },
+      {
+        "length": 1836.309393,
+        "net": "LCD_SCK_MCU"
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "29cb38f8dec644bdb7c3f00ebef68d05",
+    "projectName": "20261220_veh_sim_panel",
+    "documentUuid": "44da318b2d55715a",
+    "documentType": "pcb",
+    "tabId": "44da318b2d55715a@29cb38f8dec644bdb7c3f00ebef68d05",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "29cb38f8dec644bdb7c3f00ebef68d05",
+    "projectName": "20261220_veh_sim_panel",
+    "documentUuid": "44da318b2d55715a",
+    "documentType": "pcb",
+    "tabId": "44da318b2d55715a@29cb38f8dec644bdb7c3f00ebef68d05",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 2206,
+  "seqAbandoned": 0
+}

@@ -1,0 +1,68 @@
+{
+  "activeUuid": "49141b615a31df33",
+  "documents": [
+    {
+      "uuid": "44da318b2d55715a",
+      "type": "pcb",
+      "name": "PCB1",
+      "parent": "29cb38f8dec644bdb7c3f00ebef68d05",
+      "active": false
+    },
+    {
+      "uuid": "49141b615a31df33",
+      "type": "schematic",
+      "name": "01 USB-C 与电流识别",
+      "parent": "069c6d4af0341996",
+      "active": true
+    },
+    {
+      "uuid": "56e3760d4d190124",
+      "type": "schematic",
+      "name": "02 降压与外设供电",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "f9b2f28717f5ac0d",
+      "type": "schematic",
+      "name": "03 ESP32-S3 与调试",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "880084fcbe77a067",
+      "type": "schematic",
+      "name": "04 屏幕与信号隔离",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "c3f649802567bb33",
+      "type": "schematic",
+      "name": "05 转向、换挡与点火",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "6c8d121af0bcd22c",
+      "type": "schematic",
+      "name": "06 油门与制动",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "57f2973812dfe722",
+      "type": "schematic",
+      "name": "07 指示灯与功能键",
+      "parent": "069c6d4af0341996",
+      "active": false
+    },
+    {
+      "uuid": "99d18c565b44cc8f",
+      "type": "schematic",
+      "name": "08 音频与扬声器",
+      "parent": "069c6d4af0341996",
+      "active": false
+    }
+  ]
+}
