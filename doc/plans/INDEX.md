@@ -2,7 +2,7 @@
 
 | 计划 | 类型 | 状态 | 下一步 |
 |---|---|---|---|
-| [ESP32 车辆动力学模拟与仪表盘玩具硬件方案](records/20261219_esp32_dash_pcb.md) · `esp32_dash_pcb` | 硬件 · L | Draft | [校对 Excalidraw 布局](records/20261219_esp32_dash_pcb_plan/layout.excalidraw)，[核对屏板直插](records/20261219_esp32_dash_pcb_plan/screen-stack.svg)、磁轴试样和两只直焊开关的封装及净空后用 gsw-approve 评审 |
+| [ESP32 车辆动力学模拟与仪表盘玩具硬件方案](records/20261219_esp32_dash_pcb.md) · `esp32_dash_pcb` | 硬件 · L | Draft | 按[布局图](records/20261219_esp32_dash_pcb_plan/layout.excalidraw)试装磁轴和[直插屏板](records/20261219_esp32_dash_pcb_plan/screen-stack.svg)，复核开关封装与插座后评审 |
 | [赛车驾驶舱控制面板与驾驶控件](records/20261219_cockpit_controls.md) | research | Done | 要落地就用 gsw-plan |
 | [ESP32 非触控屏接线与显示原理](records/20261219_esp32_display.md) | research | Done | 要落地就用 gsw-plan |
 | [屏幕显示原理与分类速查](records/20261219_display_principles.md) | research | Done | [查看速查文档](../research/202612191844_屏幕显示原理与分类速查.md)，要落地就用 gsw-plan |
