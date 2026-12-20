@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="940" viewBox="0 0 1600 940" role="img" aria-labelledby="a b"><title id="a">HS35B01A 屏板直插与针序</title><desc id="b">上侧屏板排针向下，主板排母朝上。首脚为地，位于靠近操作者的下端。板间距与跳线待实测。</desc><style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif}</style>
+<rect x="0" y="0" width="1600" height="940" rx="0" fill="#f1f6f7"/>
+<rect x="44" y="36" width="9" height="43" rx="2" fill="#007968"/>
+<text x="72" y="71" fill="#14364a" font-size="37" font-weight="700" text-anchor="start">HS35B01A   屏板直插与针序</text>
+<text x="1554" y="68" fill="#526c7b" font-size="21" font-weight="500" text-anchor="end">桌面驾驶仪表盘    /    安装草案    ·    单位 mm</text>
+<rect x="40" y="113" width="775" height="671" rx="19" fill="white"/>
+<rect x="836" y="113" width="724" height="671" rx="19" fill="white"/>
+<text x="71" y="162" fill="#007968" font-size="26" font-weight="700" text-anchor="start">01    侧面装配</text>
+<text x="782" y="161" fill="#526c7b" font-size="19" font-weight="500" text-anchor="end">沿针列观察   ·   示意图</text>
+<rect x="249" y="226" width="452" height="45" rx="5" fill="#14364a"/>
+<rect x="257" y="218" width="427" height="10" rx="2" fill="#55bfa8"/>
+<text x="410" y="256" fill="#fff" font-size="20" font-weight="600" text-anchor="middle">显示面朝上</text>
+<rect x="99" y="272" width="620" height="28" rx="2" fill="#1d8177"/>
+<text x="407" y="293" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">HS35B01A 屏板</text>
+<rect x="80" y="520" width="662" height="28" rx="2" fill="#14364a"/>
+<text x="405" y="541" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">主板</text>
+<rect x="147" y="300" width="80" height="50" rx="3" fill="#415869"/>
+<rect x="145" y="350" width="84" height="170" rx="3" fill="#14364a"/>
+<rect x="165" y="350" width="44" height="137" rx="1" fill="#edf3f4"/>
+<rect x="180" y="241" width="14" height="229" rx="2" fill="#ffc669"/>
+<rect x="180" y="272" width="14" height="26" rx="0" fill="#c89539"/>
+<rect x="180" y="520" width="14" height="55" rx="1" fill="#c89539"/>
+<rect x="159" y="365" width="16" height="93" rx="3" fill="#ecaa46"/>
+<rect x="199" y="365" width="16" height="93" rx="3" fill="#ecaa46"/>
+<rect x="168" y="385" width="12" height="43" rx="3" fill="#f3b95e"/>
+<rect x="194" y="385" width="12" height="43" rx="3" fill="#f3b95e"/>
+<rect x="557" y="300" width="61" height="220" rx="4" fill="#c3d5dd"/>
+<rect x="571" y="300" width="10" height="220" rx="0" fill="#dde8ed"/>
+<rect x="546" y="300" width="83" height="10" rx="2" fill="#8aa9b7"/>
+<rect x="546" y="510" width="83" height="10" rx="2" fill="#8aa9b7"/>
+<path d="M221 326 L272 326" fill="none" stroke="#537482" stroke-width="2" />
+<text x="288" y="333" fill="#14364a" font-size="21" font-weight="700" text-anchor="start">CN2  公排针朝下</text>
+<text x="288" y="362" fill="#526c7b" font-size="18" font-weight="400" text-anchor="start">塑高 2.5，配合针长 6</text>
+<path d="M223 418 L272 418" fill="none" stroke="#537482" stroke-width="2" />
+<text x="288" y="425" fill="#14364a" font-size="21" font-weight="700" text-anchor="start">J2  母座朝上</text>
+<text x="288" y="454" fill="#526c7b" font-size="18" font-weight="400" text-anchor="start">塑高 8.5，直插焊接</text>
+<path d="M588 373 L588 450" fill="none" stroke="#859eae" stroke-width="1.8" stroke-dasharray="5 5"/>
+<text x="587" y="406" fill="#14364a" font-size="19" font-weight="600" text-anchor="middle">支柱</text>
+<path d="M700 301 L700 519" fill="none" stroke="#a15113" stroke-width="2" />
+<path d="M687 301 L713 301" fill="none" stroke="#a15113" stroke-width="2" />
+<path d="M687 519 L713 519" fill="none" stroke="#a15113" stroke-width="2" />
+<rect x="646" y="376" width="114" height="64" rx="6" fill="#fff6e8"/>
+<text x="703" y="402" fill="#a15113" font-size="21" font-weight="700" text-anchor="middle">约 11</text>
+<text x="703" y="426" fill="#a15113" font-size="17" font-weight="500" text-anchor="middle">待试装</text>
+<text x="71" y="615" fill="#14364a" font-size="22" font-weight="700" text-anchor="start">板间距按插合后的两块 PCB 内表面实测</text>
+<text x="71" y="659" fill="#526c7b" font-size="20" font-weight="400" text-anchor="start">先让排针对正母座并自然插合，再选等高的四根支柱。</text>
+<text x="71" y="697" fill="#526c7b" font-size="20" font-weight="400" text-anchor="start">约 11 mm 仅为两侧塑高相加，换排针后须重新测量。</text>
+<text x="71" y="735" fill="#526c7b" font-size="20" font-weight="400" text-anchor="start">检查针尾避开玻璃与排线，禁止用螺丝把两块板强行拉紧。</text>
+<text x="867" y="162" fill="#007968" font-size="26" font-weight="700" text-anchor="start">02    主板正视</text>
+<text x="1529" y="161" fill="#526c7b" font-size="19" font-weight="500" text-anchor="end">CN2 在屏幕左侧    ·    X = 64.68</text>
+<rect x="864" y="188" width="666" height="43" rx="5" fill="#e9f0f3"/>
+<text x="923" y="217" fill="#526c7b" font-size="19" font-weight="600" text-anchor="middle">脚号</text>
+<text x="1030" y="217" fill="#526c7b" font-size="19" font-weight="600" text-anchor="middle">屏板信号</text>
+<text x="1210" y="217" fill="#526c7b" font-size="19" font-weight="600" text-anchor="start">主板连接</text>
+<text x="1478" y="217" fill="#526c7b" font-size="19" font-weight="600" text-anchor="middle">Y</text>
+<path d="M864 279 L1530 279" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="257" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="264" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">10</text>
+<text x="1030" y="264" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">FCS</text>
+<text x="1210" y="264" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">空置</text>
+<text x="1478" y="264" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">37.20</text>
+<path d="M864 325 L1530 325" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="303" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="310" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">9</text>
+<text x="1030" y="310" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">FSO</text>
+<text x="1210" y="310" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">空置</text>
+<text x="1478" y="310" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">39.74</text>
+<path d="M864 371 L1530 371" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="349" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="356" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">8</text>
+<text x="1030" y="356" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">BLK</text>
+<text x="1210" y="356" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO15  预留开漏级</text>
+<text x="1478" y="356" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">42.28</text>
+<path d="M864 417 L1530 417" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="395" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="402" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">7</text>
+<text x="1030" y="402" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">CS</text>
+<text x="1210" y="402" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO10  片选</text>
+<text x="1478" y="402" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">44.82</text>
+<path d="M864 463 L1530 463" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="441" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="448" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">6</text>
+<text x="1030" y="448" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">DC / RS</text>
+<text x="1210" y="448" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO13  数据选择</text>
+<text x="1478" y="448" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">47.36</text>
+<path d="M864 509 L1530 509" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="487" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="494" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">5</text>
+<text x="1030" y="494" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">RES</text>
+<text x="1210" y="494" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO14  复位</text>
+<text x="1478" y="494" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">49.90</text>
+<path d="M864 555 L1530 555" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="533" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="540" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">4</text>
+<text x="1030" y="540" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">SDA</text>
+<text x="1210" y="540" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO11  写数据</text>
+<text x="1478" y="540" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">52.44</text>
+<path d="M864 601 L1530 601" fill="none" stroke="#dee9ec" stroke-width="1" />
+<circle cx="887" cy="579" r="8" fill="#fff" stroke="#62808f" stroke-width="3"/>
+<text x="923" y="586" fill="#14364a" font-size="20" font-weight="700" text-anchor="middle">3</text>
+<text x="1030" y="586" fill="#14364a" font-size="20" font-weight="600" text-anchor="middle">SCL</text>
+<text x="1210" y="586" fill="#14364a" font-size="19" font-weight="400" text-anchor="start">GPIO12  时钟</text>
+<text x="1478" y="586" fill="#14364a" font-size="19" font-weight="500" text-anchor="middle">54.98</text>
+<rect x="864" y="604" width="666" height="43" rx="4" fill="#d9f2ec"/>
+<circle cx="887" cy="625" r="8" fill="#fff" stroke="#007968" stroke-width="3"/>
+<text x="923" y="632" fill="#007968" font-size="20" font-weight="700" text-anchor="middle">2</text>
+<text x="1030" y="632" fill="#007968" font-size="20" font-weight="600" text-anchor="middle">VCC</text>
+<text x="1210" y="632" fill="#007968" font-size="19" font-weight="600" text-anchor="start">PER 屏电源</text>
+<text x="1478" y="632" fill="#007968" font-size="19" font-weight="500" text-anchor="middle">57.52</text>
+<rect x="864" y="650" width="666" height="43" rx="4" fill="#fff2de"/>
+<rect x="878" y="662" width="18" height="18" rx="1" fill="#a15113"/>
+<text x="923" y="678" fill="#a15113" font-size="20" font-weight="700" text-anchor="middle">1</text>
+<text x="1030" y="678" fill="#a15113" font-size="20" font-weight="600" text-anchor="middle">GND</text>
+<text x="1210" y="678" fill="#a15113" font-size="19" font-weight="600" text-anchor="start">地</text>
+<text x="1478" y="678" fill="#a15113" font-size="19" font-weight="500" text-anchor="middle">60.06</text>
+<text x="868" y="741" fill="#a15113" font-size="20" font-weight="600" text-anchor="start">方形 1 脚朝前，靠操作者。背面看时按脚号对应。</text>
+<rect x="40" y="806" width="1520" height="107" rx="14" fill="#14364a"/>
+<text x="71" y="849" fill="#70e2c8" font-size="24" font-weight="700" text-anchor="start">四线 SPI</text>
+<text x="71" y="885" fill="#ecf5fa" font-size="19" font-weight="400" text-anchor="start">M0、M1、M2 均设高电平</text>
+<text x="512" y="849" fill="#70e2c8" font-size="23" font-weight="700" text-anchor="start">针距 2.54    ·    1 × 10</text>
+<text x="512" y="885" fill="#ecf5fa" font-size="19" font-weight="400" text-anchor="start">1 至 10 脚中心距 22.86，四孔孔距 90.52 × 51.26</text>
+<text x="1090" y="849" fill="#70e2c8" font-size="23" font-weight="700" text-anchor="start">背光默认亮</text>
+<text x="1090" y="885" fill="#ecf5fa" font-size="19" font-weight="400" text-anchor="start">8 脚拉低灭，首样断开控制级验证。</text>
+</svg>

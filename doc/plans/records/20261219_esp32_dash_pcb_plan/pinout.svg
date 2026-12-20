@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1190" viewBox="0 0 1600 1190" role="img" aria-labelledby="ttl ds"><title id="ttl">ESP32-S3-WROOM-1-N8R8 引脚分配草案</title><desc id="ds">以天线朝上、从模组器件面观察。外围脚号为 1 到 40，中央接地焊盘为 41，主控空余 GPIO40、47、48。</desc><style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1190" viewBox="0 0 1600 1190" role="img" aria-labelledby="ttl ds"><title id="ttl">ESP32-S3-WROOM-1-N16R16VA 引脚分配草案</title><desc id="ds">以天线朝上、从模组器件面观察。外围脚号为 1 到 40，中央接地焊盘为 41，主控空余 GPIO40、47、48，其中 GPIO47 和 48 仅适用 1.8 V。</desc><style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif}</style>
 <rect x="0" y="0" width="1600" height="1190" rx="0" fill="#f2f6f7"/>
 <rect x="48" y="40" width="9" height="43" rx="2" fill="#008877"/>
-<text x="77" y="76" font-size="37" fill="#102e43" text-anchor="start" font-weight="700">ESP32-S3-WROOM-1-N8R8</text>
-<text x="648" y="75" font-size="31" fill="#304f61" text-anchor="start" font-weight="600">模组引脚分配</text>
+<text x="77" y="76" font-size="37" fill="#102e43" text-anchor="start" font-weight="700">ESP32-S3-WROOM-1-N16R16VA</text>
+<text x="732" y="75" font-size="31" fill="#304f61" text-anchor="start" font-weight="600">模组引脚分配</text>
 <text x="1554" y="70" font-size="22" fill="#466274" text-anchor="end" font-weight="400">桌面驾驶仪表盘    /    硬件草案</text>
 <path d="M46 111L1554 111" stroke="#c1d2d9" fill="none" stroke-width="1.5"/>
 <text x="49" y="157" font-size="24" fill="#14334b" text-anchor="start" font-weight="700">按模组器件面俯视</text>
@@ -131,7 +131,7 @@
 <text x="800" y="418" font-size="20" fill="#b8d3de" text-anchor="middle" font-weight="400">已含背光控制预留</text>
 <path d="M615 450L985 450" stroke="#426374" fill="none" stroke-width="1.5"/>
 <text x="800" y="501" font-size="32" fill="#b1e570" text-anchor="middle" font-weight="700">剩余 3 路</text>
-<text x="800" y="544" font-size="20" fill="#def0c3" text-anchor="middle" font-weight="600">GPIO40    ·    GPIO47    ·    GPIO48</text>
+<text x="800" y="544" font-size="20" fill="#def0c3" text-anchor="middle" font-weight="600">GPIO40 常规电平   ·   GPIO47、48 仅 1.8 V</text>
 <rect x="641" y="582" width="318" height="56" rx="10" fill="#2f5265"/>
 <text x="800" y="618" font-size="22" fill="#e8f2f6" text-anchor="middle" font-weight="600">41    EPAD    接地</text>
 <text x="800" y="680" font-size="19" fill="#b9d2dd" text-anchor="middle" font-weight="400">USB 调试保留 GPIO19 和 20</text>
@@ -192,7 +192,7 @@
 <path d="M945 850L995 850" stroke="#a9c4cb" fill="none" stroke-width="2"/>
 <text x="970" y="876" font-size="17" fill="#456371" text-anchor="middle" font-weight="400">拨杆</text>
 <path d="M1013 850L1131 850" stroke="#a9c4cb" fill="none" stroke-width="2"/>
-<text x="1072" y="876" font-size="17" fill="#456371" text-anchor="middle" font-weight="400">备用</text>
+<text x="1072" y="876" font-size="17" fill="#824910" text-anchor="middle" font-weight="600">1.8 V</text>
 <path d="M1149 850L1199 850" stroke="#a9c4cb" fill="none" stroke-width="2"/>
 <text x="1174" y="876" font-size="17" fill="#456371" text-anchor="middle" font-weight="400">启动</text>
 <rect x="46" y="908" width="1508" height="170" rx="17" fill="#ffffff"/>
@@ -213,5 +213,5 @@
 <text x="1270" y="997" font-size="24" fill="#17384b" text-anchor="start" font-weight="600">备用数字口</text>
 <text x="1270" y="1032" font-size="18" fill="#526e80" text-anchor="start" font-weight="400">不支持模拟采样</text>
 <text x="49" y="1124" font-size="20" fill="#365668" text-anchor="start" font-weight="400">36 路 GPIO 中，八线 PSRAM 占 3 路，启动配置保留 4 路，原生 USB 和 UART0 各保留 2 路。EN 和接地焊盘不计入 GPIO。</text>
-<text x="49" y="1162" font-size="19" fill="#516c7b" text-anchor="start" font-weight="400">沿用 USB Serial/JTAG。外接四线 JTAG 会与转向输入冲突。图中 IO 与 GPIO 编号相同，封装尺寸以原厂图为准。</text>
+<text x="49" y="1162" font-size="19" fill="#516c7b" text-anchor="start" font-weight="400">N16R8 备选可沿用本图的已分配引脚。为兼容两个版本，GPIO47、48 均悬空。原生 USB 调试与转向输入可同时使用。</text>
 </svg>
